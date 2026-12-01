@@ -3,7 +3,16 @@ import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const data = JSON.parse(readFileSync(path.join(root, 'src/data/game-data.json'), 'utf8'))
+const dataDir = path.join(root, 'src/data')
+const read = (name) => JSON.parse(readFileSync(path.join(dataDir, name), 'utf8'))
+
+const game = read('game.json')
+const categories = read('categories.json')
+const elements = read('elements.json')
+const combination = read('combinations.json')
+const catalog = read('catalog.json')
+
+const data = { game, categories, elements, combination, catalog }
 
 const errors = []
 const byName = new Map()

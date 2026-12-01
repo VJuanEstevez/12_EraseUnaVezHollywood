@@ -1,10 +1,14 @@
-import data from '../data/game-data.json'
+import game from '../data/game.json'
+import categoriesData from '../data/categories.json'
+import elementsData from '../data/elements.json'
+import combinationsData from '../data/combinations.json'
+import catalogData from '../data/catalog.json'
 
-export const gameMeta = data.game
-export const categories = data.categories
-export const elements = data.elements
-export const combinations = data.combination
-export const catalog = data.catalog
+export const gameMeta = game
+export const categories = categoriesData
+export const elements = elementsData
+export const combinations = combinationsData
+export const catalog = catalogData
 export const totalElements = elements.length
 export const totalRecipes = combinations.length
 

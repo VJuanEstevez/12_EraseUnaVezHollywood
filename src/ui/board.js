@@ -65,7 +65,7 @@ function spawnToken(name, x, y) {
   }
   const folder = element ? folderByCategory[element.category] : null
   const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')
-  const image = folder ? `/images/${folder}/${slug}.avif` : null
+  const image = folder ? new URL(`images/${folder}/${slug}.avif`, document.baseURI).href : null
   if (image) {
     const img = document.createElement('img')
     img.className = 'token__photo'

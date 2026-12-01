@@ -1,0 +1,42 @@
+{
+  "base": {
+    "label": "Elementos base",
+    "color": "#94a3b8"
+  },
+  "crew": {
+    "label": "Oficios",
+    "color": "#f59e0b"
+  },
+  "industry": {
+    "label": "Industria",
+    "color": "#ef4444"
+  },
+  "concept": {
+    "label": "Conceptos",
+    "color": "#a78bfa"
+  },
+  "award": {
+    "label": "Premios",
+    "color": "#fbbf24"
+  },
+  "director": {
+    "label": "Directores",
+    "color": "#f87171"
+  },
+  "actor": {
+    "label": "Actores",
+    "color": "#60a5fa"
+  },
+  "actress": {
+    "label": "Actrices",
+    "color": "#f472b6"
+  },
+  "film": {
+    "label": "Películas",
+    "color": "#34d399"
+  },
+  "character": {
+    "label": "Personajes",
+    "color": "#c084fc"
+  }
+}

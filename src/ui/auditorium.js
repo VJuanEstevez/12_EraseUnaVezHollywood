@@ -45,7 +45,7 @@ function slug(name) {
 function seatImage(element) {
   const folder = folderByCategory[element.category]
   if (!folder) return null
-  return `/images/${folder}/${slug(element.name)}.avif`
+  return new URL(`images/${folder}/${slug(element.name)}.avif`, document.baseURI).href
 }
 
 function createSeat(element) {
@@ -84,11 +84,30 @@ function createSeat(element) {
 /** Construye una única rejilla con todas las butacas seguidas. */
 function buildGrid() {
   const categoryOrder = Object.keys(categories)
-  const sorted = [...elements].sort((a, b) => {
-    const diff = categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category)
-    if (diff !== 0) return diff
-    return a.name.localeCompare(b.name)
-  })
+  const byCategory = {}
+  for (const element of elements) {
+    (byCategory[element.category] ??= []).push(element)
+  }
+
+  const sorted = []
+  const handled = new Set()
+  for (const category of categoryOrder) {
+    if (handled.has(category)) continue
+    if (category === 'actor' || category === 'actress') {
+      const actors = (byCategory.actor ?? []).slice().sort((a, b) => a.name.localeCompare(b.name))
+      const actresses = (byCategory.actress ?? []).slice().sort((a, b) => a.name.localeCompare(b.name))
+      const max = Math.max(actors.length, actresses.length)
+      for (let i = 0; i < max; i += 1) {
+        if (actors[i]) sorted.push(actors[i])
+        if (actresses[i]) sorted.push(actresses[i])
+      }
+      handled.add('actor')
+      handled.add('actress')
+      continue
+    }
+    sorted.push(...(byCategory[category] ?? []).slice().sort((a, b) => a.name.localeCompare(b.name)))
+    handled.add(category)
+  }
 
   const grid = document.createElement('ul')
   grid.className = 'seat-grid'

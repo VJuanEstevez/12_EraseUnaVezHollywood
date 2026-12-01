@@ -37,6 +37,7 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
+
   /* La marca flota sobre el contenido: solo el botón recibe los clics. */
   pointer-events: none;
 }

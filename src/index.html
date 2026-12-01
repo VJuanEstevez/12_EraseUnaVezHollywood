@@ -8,6 +8,13 @@
   <meta name="description"
     content="Juego de combinación al estilo alchemy: mezcla Persona, Cámara y Guion y descubre las recetas del cine." />
   <link rel="stylesheet" href="./styles/main.css" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#d9a441" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hollywood" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 </head>
 
 <body>
@@ -83,6 +90,7 @@
       <button type="button" class="button button--ghost" id="close-menu">Cerrar</button>
     </div>
     <nav class="nav-drawer__actions" aria-label="Acciones del juego">
+      <button type="button" class="button button--ghost" id="install-app" hidden>Instalar app</button>
       <button type="button" class="button button--ghost" id="clear-board">Limpiar la pantalla</button>
       <button type="button" class="button button--ghost" id="open-recipes">Ver combinaciones</button>
       <button type="button" class="button button--ghost" id="open-catalog">Ver el archivo</button>
@@ -136,7 +144,7 @@
     </div>
   </dialog>
 
-  <button type="button" class="button button--gold clear-screen--floating" id="clear-screen">Limpiar la pantalla</button>
+  <button type="button" class="button button--gold clear-screen--floating" id="clear-screen" aria-label="Limpiar la pantalla">🧹</button>
 
   <script type="module" src="./main.js"></script>
 </body>

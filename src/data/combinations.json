@@ -1,0 +1,1367 @@
+[
+  {
+    "a": "Persona",
+    "b": "Cámara",
+    "results": [
+      "Director"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Guion",
+    "results": [
+      "Actor"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Guion",
+    "results": [
+      "Actriz"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Persona",
+    "results": [
+      "Público"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Actor",
+    "results": [
+      "Película"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Publico",
+    "results": [
+      "Taquilla"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Taquilla",
+    "results": [
+      "Blockbuster"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Película",
+    "results": [
+      "Fama"
+    ]
+  },
+  {
+    "a": "Actor",
+    "b": "Fama",
+    "results": [
+      "Estrella de Cine"
+    ]
+  },
+  {
+    "a": "Actor",
+    "b": "Blockbuster",
+    "results": [
+      "Personaje"
+    ]
+  },
+  {
+    "a": "Actor",
+    "b": "Cámara",
+    "results": [
+      "Primer Plano"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Estrella de Cine",
+    "results": [
+      "Pareja de Hollywood"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Película",
+    "results": [
+      "Festival de Cine"
+    ]
+  },
+  {
+    "a": "Festival de Cine",
+    "b": "Estrella de Cine",
+    "results": [
+      "Alfombra Roja"
+    ]
+  },
+  {
+    "a": "Festival de Cine",
+    "b": "Alfombra Roja",
+    "results": [
+      "Óscar"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Cámara",
+    "results": [
+      "Paparazzi"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Oscar",
+    "results": [
+      "John Ford"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Óscar",
+    "results": [
+      "Martin Scorsese"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Paparazzi",
+    "results": [
+      "Francis Ford Coppola"
+    ]
+  },
+  {
+    "a": "Blockbuster",
+    "b": "Director",
+    "results": [
+      "Steven Spielberg"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Martin Scorsese",
+    "results": [
+      "Woody Allen"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Francis Ford Coppola",
+    "results": [
+      "Stanley Kubrick"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Steven Spielberg",
+    "results": [
+      "Alfred Hitchcock"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Woody Allen",
+    "results": [
+      "Orson Welles"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Stanley Kubrick",
+    "results": [
+      "Billy Wilder"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Alfred Hitchcock",
+    "results": [
+      "George Lucas"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Orson Welles",
+    "results": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "a": "Director",
+    "b": "Billy Wilder",
+    "results": [
+      "Quentin Tarantino"
+    ]
+  },
+  {
+    "a": "Actor",
+    "b": "Oscar",
+    "results": [
+      "Daniel Day-Lewis"
+    ]
+  },
+  {
+    "a": "John Ford",
+    "b": "Estrella de Cine",
+    "results": [
+      "John Wayne"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Quentin Tarantino",
+    "results": [
+      "Leonardo Di Caprio"
+    ]
+  },
+  {
+    "a": "Francis Ford Coppola",
+    "b": "Daniel Day-Lewis",
+    "results": [
+      "Robert De Niro"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "John Wayne",
+    "results": [
+      "Al Pacino"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Leonardo Di Caprio",
+    "results": [
+      "Tom Hanks"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Blockbuster",
+    "results": [
+      "Tom Cruise"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Al Pacino",
+    "results": [
+      "Will Smith"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tom Hanks",
+    "results": [
+      "Marlon Brando"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tom Cruise",
+    "results": [
+      "Jack Nicholson"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Will Smith",
+    "results": [
+      "James Stewart"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Marlon Brando",
+    "results": [
+      "Cary Grant"
+    ]
+  },
+  {
+    "a": "Estrella de Cine",
+    "b": "Primer Plano",
+    "results": [
+      "Humphrey Bogart"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "James Stewart",
+    "results": [
+      "Anthony Hopkins"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Cary Grant",
+    "results": [
+      "Sylvester Stallone"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Humphrey Bogart",
+    "results": [
+      "Arnold Schwarzenegger"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Anthony Hopkins",
+    "results": [
+      "Christian Bale"
+    ]
+  },
+  {
+    "a": "Actriz",
+    "b": "Oscar",
+    "results": [
+      "Katherine Hepburn"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Arnold Schwarzenegger",
+    "results": [
+      "Kate Winslet"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Christian Bale",
+    "results": [
+      "Meryl Streep"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Katherine Hepburn",
+    "results": [
+      "Diane Keaton"
+    ]
+  },
+  {
+    "a": "Actriz",
+    "b": "Woody Allen",
+    "results": [
+      "Mia Farrow"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Meryl Streep",
+    "results": [
+      "Bette Davis"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Diane Keaton",
+    "results": [
+      "Julia Roberts"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Mia Farrow",
+    "results": [
+      "Audrey Hepburn"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Bette Davis",
+    "results": [
+      "Ingrid Bergman"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Julia Roberts",
+    "results": [
+      "Frances McDormand"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Audrey Hepburn",
+    "results": [
+      "Charlize Theron"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ingrid Bergman",
+    "results": [
+      "Barbie"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Frances McDormand",
+    "results": [
+      "Marilyn Monroe"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Charlize Theron",
+    "results": [
+      "Ben Hur"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Barbie",
+    "results": [
+      "Titanic"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Marilyn Monroe",
+    "results": [
+      "El Señor de los Anillos"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ben Hur",
+    "results": [
+      "Uno de los nuestros"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Titanic",
+    "results": [
+      "Taxi Driver"
+    ]
+  },
+  {
+    "a": "John Ford",
+    "b": "Pelicula",
+    "results": [
+      "Centauros del desierto"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Uno de los nuestros",
+    "results": [
+      "¡Qué verde era mi valle!"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Taxi Driver",
+    "results": [
+      "El hombre que mató a Liberty Valance"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Katherine Hepburn",
+    "results": [
+      "Historias de Filadelfia"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "¡Qué verde era mi valle!",
+    "results": [
+      "El Padrino II"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Meryl Streep",
+    "results": [
+      "Los puentes de Madison"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Historias de Filadelfia",
+    "results": [
+      "El Padrino I"
+    ]
+  },
+  {
+    "a": "Blockbuster",
+    "b": "Steven Spielberg",
+    "results": [
+      "Parque Jurásico"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Steven Spielberg",
+    "results": [
+      "Tiburón"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El Padrino I",
+    "results": [
+      "Indiana Jones"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Parque Jurásico",
+    "results": [
+      "Forrest Gump"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tom Hanks",
+    "results": [
+      "Salvar al soldado Ryan"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Woody Allen",
+    "results": [
+      "Annie Hall"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Woody Allen",
+    "results": [
+      "Manhattan"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Woody Allen",
+    "results": [
+      "Match Point"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Stanley Kubrick",
+    "results": [
+      "2001: Una odisea en el espacio"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jack Nicholson",
+    "results": [
+      "El resplandor"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Alfred Hitchcock",
+    "results": [
+      "Psicosis"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "2001: Una odisea en el espacio",
+    "results": [
+      "Vértigo"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El resplandor",
+    "results": [
+      "La ventana indiscreta"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Psicosis",
+    "results": [
+      "Ciudadano Kane"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Vértigo",
+    "results": [
+      "El crepúsculo de los dioses"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "La ventana indiscreta",
+    "results": [
+      "Con faldas y a lo loco"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ciudadano Kane",
+    "results": [
+      "La guerra de las galaxias"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El crepúsculo de los dioses",
+    "results": [
+      "El imperio contraataca"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Con faldas y a lo loco",
+    "results": [
+      "El caballero oscuro"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "La guerra de las galaxias",
+    "results": [
+      "Origen"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El imperio contraataca",
+    "results": [
+      "Interstellar"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El caballero oscuro",
+    "results": [
+      "Pulp Fiction"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Interstellar",
+    "results": [
+      "Kill Bill"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Pulp Fiction",
+    "results": [
+      "Malditos bastardos"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Perros de la calle",
+    "results": [
+      "Django desencadenado"
+    ]
+  },
+  {
+    "a": "Pelicula",
+    "b": "Humphrey Bogart",
+    "results": [
+      "Casablanca"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Malditos bastardos",
+    "results": [
+      "Doce hombres sin piedad"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Django desencadenado",
+    "results": [
+      "Lawrence de Arabia"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Casablanca",
+    "results": [
+      "Lo que el viento se llevó"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Doce hombres sin piedad",
+    "results": [
+      "Cantando bajo la lluvia"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Lawrence de Arabia",
+    "results": [
+      "El mago de Oz"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Lo que el viento se llevó",
+    "results": [
+      "Alien, el octavo pasajero"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Cantando bajo la lluvia",
+    "results": [
+      "Blade Runner"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El mago de Oz",
+    "results": [
+      "Apocalipsis ahora"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El octavo pasajero",
+    "results": [
+      "Toro salvaje"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Apocalipsis ahora",
+    "results": [
+      "Infiltrados"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Toro salvaje",
+    "results": [
+      "Don Vito Corleone"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Buenos muchachos",
+    "results": [
+      "Michael Corleone"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Infiltrados",
+    "results": [
+      "Travis Bickle"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Don Vito Corleone",
+    "results": [
+      "Jake LaMotta"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Michael Corleone",
+    "results": [
+      "Tony Montana"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Travis Bickle",
+    "results": [
+      "Ellen Ripley"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jake LaMotta",
+    "results": [
+      "Han Solo"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tony Montana",
+    "results": [
+      "Darth Vader"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ellen Ripley",
+    "results": [
+      "James Bond"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Han Solo",
+    "results": [
+      "Hannibal Lecter"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Darth Vader",
+    "results": [
+      "Capitán Miller"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "James Bond",
+    "results": [
+      "Rose DeWitt Bukater"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Hannibal Lecter",
+    "results": [
+      "Jack Dawson"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Capitán Miller",
+    "results": [
+      "Rick Blaine"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Rose DeWitt Bukater",
+    "results": [
+      "El vagabundo"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jack Dawson",
+    "results": [
+      "Dorothy Gale"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Rick Blaine",
+    "results": [
+      "Norman Bates"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El vagabundo",
+    "results": [
+      "Gollum"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Dorothy Gale",
+    "results": [
+      "Gandalf"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Norman Bates",
+    "results": [
+      "Marion Ravenwood"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Gollum",
+    "results": [
+      "Ridley Scott"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Gandalf",
+    "results": [
+      "David Fincher"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Marion Ravenwood",
+    "results": [
+      "Tim Burton"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ridley Scott",
+    "results": [
+      "James Cameron"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "David Fincher",
+    "results": [
+      "Peter Jackson"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tim Burton",
+    "results": [
+      "Joel Coen"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "James Cameron",
+    "results": [
+      "Guillermo del Toro"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Peter Jackson",
+    "results": [
+      "Alfonso Cuarón"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Joel Coen",
+    "results": [
+      "Alejandro G. Iñárritu"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Guillermo del Toro",
+    "results": [
+      "Denis Villeneuve"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Alfonso Cuarón",
+    "results": [
+      "Greta Gerwig"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Alejandro G. Iñárritu",
+    "results": [
+      "Sofia Coppola"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Denis Villeneuve",
+    "results": [
+      "Kathryn Bigelow"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Greta Gerwig",
+    "results": [
+      "Robert Zemeckis"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Sofia Coppola",
+    "results": [
+      "Ron Howard"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Kathryn Bigelow",
+    "results": [
+      "Clint Eastwood"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Robert Zemeckis",
+    "results": [
+      "Mel Brooks"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ron Howard",
+    "results": [
+      "Blake Edwards"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Clint Eastwood",
+    "results": [
+      "Norman Jewison"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Mel Brooks",
+    "results": [
+      "Sydney Lumet"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Blake Edwards",
+    "results": [
+      "Brad Pitt"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Norman Jewison",
+    "results": [
+      "Matt Damon"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Sydney Lumet",
+    "results": [
+      "Denzel Washington"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Brad Pitt",
+    "results": [
+      "Morgan Freeman"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Matt Damon",
+    "results": [
+      "Samuel L. Jackson"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Denzel Washington",
+    "results": [
+      "Harrison Ford"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Morgan Freeman",
+    "results": [
+      "Keanu Reeves"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Samuel L. Jackson",
+    "results": [
+      "Johnny Depp"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Harrison Ford",
+    "results": [
+      "Edward Norton"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Keanu Reeves",
+    "results": [
+      "Jake Gyllenhaal"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Johnny Depp",
+    "results": [
+      "Ryan Gosling"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Edward Norton",
+    "results": [
+      "Joaquin Phoenix"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jake Gyllenhaal",
+    "results": [
+      "Adam Driver"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Ryan Gosling",
+    "results": [
+      "Scarlett Johansson"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Joaquin Phoenix",
+    "results": [
+      "Natalie Portman"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Adam Driver",
+    "results": [
+      "Anne Hathaway"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Scarlett Johansson",
+    "results": [
+      "Cate Blanchett"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Natalie Portman",
+    "results": [
+      "Nicole Kidman"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Anne Hathaway",
+    "results": [
+      "Emma Stone"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Cate Blanchett",
+    "results": [
+      "Jennifer Lawrence"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Nicole Kidman",
+    "results": [
+      "Margot Robbie"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Emma Stone",
+    "results": [
+      "Amy Adams"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jennifer Lawrence",
+    "results": [
+      "Jessica Chastain"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Margot Robbie",
+    "results": [
+      "Saoirse Ronan"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Amy Adams",
+    "results": [
+      "Florence Pugh"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jessica Chastain",
+    "results": [
+      "Zendaya"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Saoirse Ronan",
+    "results": [
+      "Viola Davis"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Florence Pugh",
+    "results": [
+      "Lupita Nyong'o"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Zendaya",
+    "results": [
+      "Gladiator"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Viola Davis",
+    "results": [
+      "El club de la lucha"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Lupita Nyong'o",
+    "results": [
+      "El señor de los anillos: la comunidad del anillo"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Gladiator",
+    "results": [
+      "Avatar"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El club de la lucha",
+    "results": [
+      "Matrix"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El señor de los anillos: la comunidad del anillo",
+    "results": [
+      "Interestelar"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Avatar",
+    "results": [
+      "La la land"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Matrix",
+    "results": [
+      "Parásitos"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Interestelar",
+    "results": [
+      "Joker"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "La la land",
+    "results": [
+      "Blade Runner 2049"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Parásitos",
+    "results": [
+      "Maximus"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Joker",
+    "results": [
+      "Tyler Durden"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Blade Runner 2049",
+    "results": [
+      "Neo"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Maximus",
+    "results": [
+      "Jack Sparrow"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tyler Durden",
+    "results": [
+      "Tony Stark"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Neo",
+    "results": [
+      "Walter White"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jack Sparrow",
+    "results": [
+      "Jurassic Park"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Tony Stark",
+    "results": [
+      "El padrino"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Walter White",
+    "results": [
+      "Regreso al futuro"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "Jurassic Park",
+    "results": [
+      "Robert Redford"
+    ]
+  },
+  {
+    "a": "Persona",
+    "b": "El padrino",
+    "results": [
+      "Paul Newman"
+    ]
+  }
+]

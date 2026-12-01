@@ -87,3 +87,33 @@ function boot() {
 }
 
 boot()
+
+/* ── Service Worker (PWA) ─────────────────────────────── */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch((err) => console.warn('SW registration failed', err))
+  })
+}
+
+/* ── Botón de instalación ─────────────────────────────── */
+let deferredPrompt = null
+const installButton = document.querySelector('#install-app')
+
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault()
+  deferredPrompt = event
+  if (installButton) installButton.hidden = false
+})
+
+installButton?.addEventListener('click', async () => {
+  if (!deferredPrompt) return
+  deferredPrompt.prompt()
+  await deferredPrompt.userChoice
+  deferredPrompt = null
+  if (installButton) installButton.hidden = true
+})
+
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null
+  if (installButton) installButton.hidden = true
+})
