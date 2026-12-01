@@ -1,0 +1,201 @@
+/* ── Botón flotante de apertura ─────────────────────────── */
+.menu-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  font: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--ink);
+  background: var(--stage-2);
+  border: 1px solid var(--gold);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.menu-toggle:hover {
+  background: var(--gold);
+  color: #171412;
+}
+
+.menu-toggle--floating {
+  background: var(--panel);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
+}
+
+/* ── Marca junto al botón burger ────────────────────────── */
+.top-brand {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  /* La marca flota sobre el contenido: solo el botón recibe los clics. */
+  pointer-events: none;
+}
+
+.top-brand .menu-toggle {
+  pointer-events: auto;
+}
+
+.top-brand__logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  padding: 0.7rem 0.7rem 0.35rem;
+  border: 1px solid var(--gold);
+  border-radius: 0.5rem;
+  background:
+    radial-gradient(circle at 0.55rem 0.3rem, var(--gold-strong) 0 0.1rem, transparent 0.13rem) 0 0 / 1.1rem 0.55rem repeat-x,
+    linear-gradient(180deg, #2a2118, #181411);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
+  text-shadow: 0 2px 12px rgb(217 164 65 / 25%);
+}
+
+.top-brand__logo small {
+  font-size: 0.55rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--ink-muted);
+}
+
+.top-brand__logo strong {
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-strong);
+}
+
+@media (max-width: 38rem) {
+  .top-brand__logo {
+    padding: 0.6rem 0.55rem 0.3rem;
+  }
+
+  .top-brand__logo strong {
+    font-size: 0.85rem;
+  }
+}
+
+/* ── Logo dentro del cajón ──────────────────────────────── */
+.nav-drawer__logo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--panel-border);
+  font-weight: 800;
+  text-shadow: 0 2px 14px rgb(217 164 65 / 25%);
+}
+
+.nav-drawer__logo small {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  color: var(--ink-muted);
+}
+
+.nav-drawer__logo strong {
+  font-size: 1.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-strong);
+}
+
+/* ── Cajón lateral ──────────────────────────────────────── */
+.nav-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(20rem, 85vw);
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 1.25rem;
+  color: var(--ink);
+  background: var(--panel);
+  border: 0;
+  border-right: 1px solid var(--gold);
+  border-radius: 0;
+  box-shadow: 14px 0 44px rgb(0 0 0 / 55%);
+  overflow-y: auto;
+}
+
+.nav-drawer::backdrop {
+  background: rgb(8 6 5 / 72%);
+  backdrop-filter: blur(2px);
+}
+
+.nav-drawer[open] {
+  animation: drawer-in 0.2s ease-out;
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+.nav-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.nav-drawer__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.nav-drawer__actions .button {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 0.7rem 1rem;
+  text-align: left;
+}
+
+/* ── Logo oculto al hacer scroll ───────────────────────── */
+.top-brand__logo.is-hidden {
+  opacity: 0;
+  transform: translateY(-0.6rem);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* ── Buscador superior derecho ─────────────────────────── */
+.top-search {
+  position: fixed;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 30;
+}
+
+.top-search .seat-search__input {
+  width: 16rem;
+}
+
+@media (max-width: 38rem) {
+  .top-search .seat-search__input {
+    width: 10rem;
+  }
+}
+
+/* ── Botón limpiar flotante inferior derecho ───────────── */
+.clear-screen--floating {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 30;
+}

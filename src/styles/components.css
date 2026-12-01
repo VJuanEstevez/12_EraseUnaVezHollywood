@@ -1,0 +1,146 @@
+/* ── Leyenda de categorías (pie) ────────────────────────── */
+.category-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.category-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.category-legend__swatch {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid var(--chip-color);
+  border-radius: 0.2rem;
+  background: var(--chip-color);
+}
+
+/* ── Botones ────────────────────────────────────────────── */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1.1rem;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 650;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--panel-border);
+  font-size: 0.82rem;
+  padding: 0.4rem 0.85rem;
+
+  &:hover {
+    border-color: var(--gold);
+    color: var(--gold-strong);
+  }
+}
+
+/* Acción principal (bienvenida). */
+.button--gold {
+  background: var(--gold);
+  color: #171412;
+  border-color: var(--gold);
+
+  &:hover {
+    background: var(--gold-strong);
+    border-color: var(--gold-strong);
+    color: #171412;
+  }
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* ── Historial ──────────────────────────────────────────── */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: clamp(14rem, 58vh, 38rem);
+  padding: 0.2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+}
+
+.history-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 0.5rem;
+  padding: 0.5rem 0.6rem;
+  border-left: 3px solid var(--gold);
+  border-radius: 0.35rem;
+  background: var(--stage-2);
+}
+
+.history-item__pair {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.history-item__result {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.history-item__badge {
+  align-self: center;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  padding: 0.05rem 0.4rem;
+}
+
+.history-item__badge.is-new {
+  color: #171412;
+  background: var(--gold-strong);
+  border-color: var(--gold-strong);
+}
+
+/* Parejas probadas sin receta. */
+.history-item--failed {
+  border-left-color: var(--panel-border);
+  background: #1b1815;
+}
+
+.history-item--failed .history-item__result {
+  font-weight: 600;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.history-item__badge.is-failed {
+  color: #f3a9a9;
+  border-color: rgb(243 169 169 / 45%);
+}
+
+.history-empty {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}

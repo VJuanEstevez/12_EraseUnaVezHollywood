@@ -1,0 +1,134 @@
+/* ── Ventana modal de combinaciones ─────────────────────── */
+.recipes-dialog {
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: min(80vh, 44rem);
+  padding: 1.25rem;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 65%);
+  overflow: hidden;
+}
+
+.recipes-dialog::backdrop {
+  background: rgb(8 6 5 / 78%);
+  backdrop-filter: blur(3px);
+}
+
+.recipes-dialog[open] {
+  animation: dialog-in 0.18s ease-out;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.recipes-dialog__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.recipes-dialog .history-list {
+  max-height: min(56vh, 30rem);
+  margin-top: 0.75rem;
+}
+
+/* ── Archivo coleccionable ──────────────────────────────── */
+.catalog-dialog {
+  width: min(46rem, calc(100vw - 2rem));
+  max-height: min(84vh, 54rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.catalog-groups {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 0.9rem;
+}
+
+.catalog-group__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.catalog-group__title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-strong);
+}
+
+.catalog-group__count {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.catalog-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-chip {
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: var(--stage-2);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+}
+
+.catalog-chip.is-locked {
+  min-width: 2.1rem;
+  text-align: center;
+  color: var(--ink-muted);
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--panel-border);
+  opacity: 0.6;
+}
+
+/* ── Bienvenida de la primera visita ────────────────────── */
+.welcome-dialog {
+  width: min(30rem, calc(100vw - 2rem));
+}
+
+.welcome-steps {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0;
+  padding-left: 1.4rem;
+}
+
+.welcome-steps li {
+  padding-left: 0.25rem;
+  line-height: 1.5;
+}
+
+.welcome-steps strong {
+  color: var(--gold-strong);
+}
+
+.welcome-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}

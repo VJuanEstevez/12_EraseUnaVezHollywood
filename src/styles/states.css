@@ -1,0 +1,43 @@
+/* ── Estados de interacción ─────────────────────────────── */
+body.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.seat--dragging {
+  opacity: 0.35;
+  cursor: grabbing;
+  transform: none;
+}
+
+.token--dragging {
+  z-index: 6;
+  cursor: grabbing;
+  opacity: 0.85;
+}
+
+.token--selected {
+  box-shadow:
+    0 0 0 3px rgb(240 190 91 / 60%),
+    0 0 0 7px rgb(240 190 91 / 25%);
+}
+
+.history-empty[hidden] {
+  display: none;
+}
+
+/* ── Movimiento reducido ────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .seat:hover:not(:disabled) {
+    transform: none;
+  }
+}

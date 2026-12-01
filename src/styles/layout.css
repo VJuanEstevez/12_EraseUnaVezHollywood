@@ -1,0 +1,84 @@
+/* ── Estructura del juego ───────────────────────────────── */
+.game {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.board-panel,
+.auditorium {
+  width: 100%;
+  position: relative;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+}
+
+/* Pantalla al 68 % del viewport (80 % menos un 15 %) y patio al 80 %. */
+@media (min-width: 78.0625rem) {
+  .board-panel {
+    width: 68vw;
+  }
+
+  .auditorium {
+    width: 80vw;
+  }
+}
+
+/* Cabecera de panel: título a la izquierda, acción o buscador a la derecha. */
+.panel__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.panel__hint {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* El logotipo flota fijo en la esquina superior izquierda: la cabecera de la
+   pantalla deja ese sitio libre y empuja su única acción a la derecha. */
+.board-panel__head {
+  justify-content: flex-end;
+}
+
+/* La pintura del escenario vive en board.css y las fichas en tokens.css. */
+.board {
+  position: relative;
+  width: 100%;
+  height: clamp(25.5rem, 63vh, 44rem);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ── Pie ────────────────────────────────────────────────── */
+.site-footer {
+  margin: 1.75rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--panel-border);
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}
+
+/* Totales del JSON junto a la leyenda de colores. */
+.site-footer__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 50rem) {
+  .board {
+    height: clamp(24rem, 60vh, 36rem);
+  }
+}

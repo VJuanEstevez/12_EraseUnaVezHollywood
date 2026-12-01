@@ -1,0 +1,136 @@
+/* ── Fichas (fotogramas de película) ────────────────────── */
+.token {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(4.5rem, 14%, 6rem);
+  height: clamp(5rem, 14vh, 6.5rem);
+  margin: 0;
+  padding: 0.25rem 0.6rem;
+  transform: translate(-50%, -50%);
+  font: inherit;
+  font-size: clamp(0.66rem, 1vw, 0.875rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--ink);
+  background: #25201b;
+  border: 2px solid var(--chip-color, var(--gold));
+  border-radius: 0.4rem;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Perforaciones del fotograma. */
+.token::before,
+.token::after {
+  content: "";
+  position: absolute;
+  width: 0.25rem;
+  height: 0.1875rem;
+  background: var(--chip-color, var(--gold));
+  opacity: 0.8;
+}
+
+.token::before {
+  left: 0.375rem;
+  top: 0.375rem;
+}
+
+.token::after {
+  right: 0.375rem;
+  bottom: 0.375rem;
+}
+
+.token:hover {
+  filter: brightness(1.15);
+}
+
+.token__label {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.token__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.25rem;
+  margin: 0;
+  opacity: 0.55;
+  z-index: 0;
+}
+
+.token__label {
+  position: absolute;
+  left: 0.4rem;
+  right: 0.4rem;
+  bottom: 0.3rem;
+  z-index: 1;
+  text-align: center;
+}
+
+@media (max-width: 38rem) {
+  .token {
+    width: clamp(3.25rem, 18vw, 4.25rem);
+    height: clamp(4rem, 18vw, 5rem);
+    font-size: 0.6rem;
+  }
+}
+
+/* ── Animaciones de las fichas ──────────────────────────── */
+@keyframes token-pop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.55);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes token-leave {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+}
+
+@keyframes token-shake {
+  0%,
+  100% {
+    transform: translate(-50%, -50%);
+  }
+
+  25%,
+  75% {
+    transform: translate(calc(-50% + 9px), -50%);
+  }
+
+  50% {
+    transform: translate(-50%, -50%);
+  }
+}
+
+.token.is-spawning {
+  animation: token-pop 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.token.is-leaving {
+  animation: token-leave 0.28s ease-in forwards;
+  pointer-events: none;
+}
+
+.token.is-shaking {
+  animation: token-shake 0.3s ease 0.04s;
+}

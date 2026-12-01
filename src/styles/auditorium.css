@@ -1,0 +1,244 @@
+/* ── Patio de butacas: 20 butacas por fila ──────────────── */
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  gap: 0.15rem;
+  max-height: clamp(12rem, 36vh, 26rem);
+  padding: 0.35rem 0.2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+}
+
+.seat-cell {
+  min-width: 0;
+}
+
+.seat {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.2rem;
+  margin: 0;
+  padding: 0.33rem 0.13rem 0.31rem;
+  font: inherit;
+  font-size: clamp(0.55rem, 0.66vw, 0.73rem);
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  color: var(--ink);
+  background: var(--stage-2);
+  border: 2px solid var(--chip-color, var(--gold));
+  border-radius: 0.5rem 0.5rem 0.15rem 0.15rem;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transition: background-color 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+}
+
+.seat::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 18%;
+  right: 18%;
+  height: 0.28rem;
+  background: var(--chip-color, var(--gold));
+  border-radius: 0.3rem 0.3rem 0 0;
+  opacity: 0.75;
+}
+
+.seat:hover:not(:disabled) {
+  background: #322b23;
+  transform: translateY(-2px);
+}
+
+.seat__label {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.seat__photo {
+  position: absolute;
+  inset: 0.2rem 0.2rem auto 0.2rem;
+  width: calc(100% - 0.4rem);
+  height: 1.9rem;
+  object-fit: cover;
+  border-radius: 0.25rem;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.seat__label {
+  position: relative;
+  z-index: 1;
+}
+
+.seat.is-locked {
+  align-items: center;
+  background: #191613;
+  border-style: dashed;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.seat.is-locked::before {
+  opacity: 0.35;
+}
+
+.seat.is-locked .seat__label {
+  font-size: 1.05rem;
+  font-weight: 800;
+  -webkit-line-clamp: 1;
+}
+
+.seat-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 40;
+  max-width: 16rem;
+  padding: 0.55rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--stage-2);
+  border: 2px solid var(--chip-color, var(--gold));
+  border-radius: 0.5rem;
+  box-shadow: 0 12px 26px rgb(0 0 0 / 45%);
+  pointer-events: none;
+  opacity: 0.95;
+}
+
+/* ── Buscador del patio ──────────────────────────────────── */
+.seat-search {
+  display: block;
+  flex: 1 1 15rem;
+  max-width: 22rem;
+}
+
+.seat-search__label {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.seat-search__input {
+  width: 100%;
+  padding: 0.45rem 0.85rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--stage-2);
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  transition: border-color 0.15s ease;
+}
+
+.seat-search__input::placeholder {
+  color: var(--ink-muted);
+  opacity: 0.7;
+}
+
+.seat-search__input:hover {
+  border-color: var(--gold);
+}
+
+.search-empty {
+  padding: 1.25rem 0 0.5rem;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ── Acordeones por categoría ────────────────────────────── */
+.cat-group {
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.cat-group:last-child {
+  border-bottom: 0;
+}
+
+.cat-group[hidden],
+.seat-cell[hidden] {
+  display: none;
+}
+
+.cat-group__summary {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.3rem;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color 0.15s ease;
+}
+
+.cat-group__summary::-webkit-details-marker {
+  display: none;
+}
+
+.cat-group__summary:hover {
+  background: rgb(247 239 226 / 5%);
+}
+
+/* Chevron propio: el marcador nativo desaparece al poner la suma en flex. */
+.cat-group__summary::after {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-left: auto;
+  border-right: 2px solid var(--ink-muted);
+  border-bottom: 2px solid var(--ink-muted);
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+
+.cat-group[open] .cat-group__summary::after {
+  transform: rotate(225deg);
+}
+
+.cat-group__swatch {
+  flex: none;
+  width: 0.8rem;
+  height: 0.8rem;
+  background: var(--chip-color);
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 0.2rem;
+}
+
+.cat-group__name {
+  font-weight: 700;
+}
+
+.cat-group__count {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 60rem) {
+  .seat-grid {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 38rem) {
+  .seat-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .seat {
+    font-size: 0.68rem;
+  }
+}
