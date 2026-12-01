@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erase una vez Hollywood · La alquimia del séptimo arte</title>
+  <meta name="description"
+    content="Juego de combinación al estilo alchemy: mezcla Persona, Cámara y Guion y descubre las recetas del cine." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#d9a441" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hollywood" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <script type="module" crossorigin src="./assets/index-C_fGTMVe.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dx4oRP9Q.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#board">Saltar al tablero</a>
+
+  <div class="top-brand">
+    <button type="button" class="menu-toggle menu-toggle--floating" id="open-menu" aria-label="Abrir menú">☰</button>
+    <h1 class="top-brand__logo">
+      <small>Erase una vez</small>
+      <strong>Hollywood</strong>
+    </h1>
+  </div>
+
+  <search class="top-search">
+    <input class="seat-search__input" id="seat-search" type="search" placeholder="Buscar elemento descubierto"
+      autocomplete="off" spellcheck="false" aria-label="Buscar elemento descubierto" />
+  </search>
+
+  <main class="game">
+    <section class="board-panel" aria-labelledby="board-title">
+      <div class="panel__head board-panel__head">
+        <h2 id="board-title" class="visually-hidden">Pantalla de cine</h2>
+      </div>
+
+      <div id="board" class="board" tabindex="-1">
+        <div class="board__screen" aria-hidden="true">
+          <div class="board__glow"></div>
+          <div class="board__cone"></div>
+          <div class="board__perf board__perf--top"></div>
+          <div class="board__perf board__perf--bottom"></div>
+          <div class="board__curtain board__curtain--left"></div>
+          <div class="board__curtain board__curtain--right"></div>
+          <div class="board__valance"></div>
+        </div>
+        <div class="board__drop" id="board-drop">
+          <p class="board__hint" id="board-hint">Arrastra una butaca del patio y suéltala sobre otra para combinarlas</p>
+          <div class="board__toast" id="board-toast" aria-hidden="true">
+            <p class="board__toast-title"></p>
+            <p class="board__toast-text"></p>
+          </div>
+          <div class="board__burst" id="board-burst" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="auditorium">
+      <div id="elements-list"></div>
+      <p id="search-empty" class="panel__hint search-empty" hidden>Ningún elemento descubierto coincide con la
+        búsqueda.</p>
+
+      <noscript>
+        <p class="panel__hint">Este juego necesita JavaScript para funcionar.</p>
+      </noscript>
+    </section>
+  </main>
+
+  <p id="live-region" class="visually-hidden" role="status" aria-live="polite"></p>
+
+  <footer class="site-footer">
+    <div class="site-footer__row">
+      <p id="footer-totals"></p>
+      <ul id="category-legend" class="category-legend"></ul>
+    </div>
+  </footer>
+
+  <dialog id="nav-drawer" class="nav-drawer" aria-labelledby="nav-title">
+    <div class="nav-drawer__logo" aria-hidden="true">
+      <small>Erase una vez</small>
+      <strong>Hollywood</strong>
+    </div>
+    <div class="nav-drawer__head">
+      <h2 id="nav-title">Menú</h2>
+      <button type="button" class="button button--ghost" id="close-menu">Cerrar</button>
+    </div>
+    <nav class="nav-drawer__actions" aria-label="Acciones del juego">
+      <button type="button" class="button button--ghost" id="install-app" hidden>Instalar app</button>
+      <button type="button" class="button button--ghost" id="clear-board">Limpiar la pantalla</button>
+      <button type="button" class="button button--ghost" id="open-recipes">Ver combinaciones</button>
+      <button type="button" class="button button--ghost" id="open-catalog">Ver el archivo</button>
+      <button type="button" class="button button--ghost" id="welcome-open">Cómo jugar</button>
+      <button type="button" class="button button--ghost" id="reset-progress">Reiniciar progreso</button>
+    </nav>
+
+    <section class="nav-catalog" aria-labelledby="nav-catalog-title">
+      <h3 id="nav-catalog-title" class="nav-catalog__title">Archivo de Hollywood</h3>
+      <div id="nav-catalog-groups" class="catalog-groups"></div>
+    </section>
+  </dialog>
+
+  <dialog id="recipes-dialog" class="recipes-dialog" aria-labelledby="recipes-dialog-title">
+    <div class="recipes-dialog__head">
+      <h2 id="recipes-dialog-title">Combinaciones descubiertas</h2>
+      <button type="button" class="button button--ghost" id="close-recipes">Cerrar</button>
+    </div>
+    <p class="panel__hint" id="history-summary">
+      <span id="history-count"></span> · <span id="failure-count"></span>
+    </p>
+    <p class="panel__hint">Cada intento queda registrado aquí, lo más reciente arriba. Las parejas sin receta aparecen
+      como descartadas.</p>
+    <p id="history-empty" class="history-empty">Todavía no has combinado nada. ¡Empieza con Persona, Cámara y Guion!</p>
+    <ol id="history-list" class="history-list"></ol>
+  </dialog>
+
+  <dialog id="catalog-dialog" class="recipes-dialog catalog-dialog" aria-labelledby="catalog-dialog-title">
+    <div class="recipes-dialog__head">
+      <h2 id="catalog-dialog-title">Archivo de Hollywood</h2>
+      <button type="button" class="button button--ghost" id="close-catalog">Cerrar</button>
+    </div>
+    <p class="panel__hint" id="catalog-progress"></p>
+    <div id="catalog-groups" class="catalog-groups"></div>
+  </dialog>
+
+  <dialog id="welcome-dialog" class="recipes-dialog welcome-dialog" aria-labelledby="welcome-title">
+    <div class="recipes-dialog__head">
+      <h2 id="welcome-title">¿Cómo se juega?</h2>
+    </div>
+    <ol class="welcome-steps">
+      <li><strong>Elige</strong> una butaca del patio y suéltala sobre la pantalla de cine.</li>
+      <li><strong>Combina</strong> dos fichas juntas: arrástralas la una sobre la otra, o toca cada una por
+        separado.</li>
+      <li><strong>Descubre</strong> los elementos del cine. Tu progreso se guarda solo, sin cuentas ni conexión.</li>
+    </ol>
+    <p class="panel__hint" id="welcome-totals">Quedan muchos elementos y combinaciones por descubrir. Puedes volver a
+      leer esto cuando quieras desde «Cómo jugar» en el menú.</p>
+    <div class="welcome-actions">
+      <button type="button" class="button button--gold" id="welcome-start">¡A rodar!</button>
+    </div>
+  </dialog>
+
+  <button type="button" class="button button--gold clear-screen--floating" id="clear-screen">Limpiar la pantalla</button>
+
+</body>
+
+</html>
