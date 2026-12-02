@@ -38,5 +38,13 @@
   "character": {
     "label": "Personajes",
     "color": "#c084fc"
+  },
+  "fun": {
+    "label": "Diversión",
+    "color": "#a3e635"
+  },
+  "genre": {
+    "label": "Géneros",
+    "color": "#38bdf8"
   }
 }

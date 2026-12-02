@@ -1,9 +1,9 @@
 import { categories, elements } from '../game/recipes.js'
 import { initSeatDrag } from './seatDrag.js'
+import { elementImage } from './imageAsset.js'
 import * as store from './store.js'
 
 const list = document.querySelector('#elements-list')
-const legend = document.querySelector('#category-legend')
 const board = document.querySelector('#board')
 const searchInput = document.querySelector('#seat-search')
 const emptyState = document.querySelector('#search-empty')
@@ -14,39 +14,6 @@ const seats = new Map()
 let query = ''
 
 const normalize = (text) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
-
-function createLegend() {
-  if (!legend) return
-  for (const category of Object.values(categories)) {
-    const item = document.createElement('li')
-    item.className = 'category-legend__item'
-    item.style.setProperty('--chip-color', category.color)
-
-    const swatch = document.createElement('span')
-    swatch.className = 'category-legend__swatch'
-    const label = document.createElement('span')
-    label.textContent = category.label
-    item.append(swatch, label)
-    legend.append(item)
-  }
-}
-
-const folderByCategory = {
-  director: 'directors',
-  actor: 'actors',
-  actress: 'actresses',
-  film: 'films',
-}
-
-function slug(name) {
-  return name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')
-}
-
-function seatImage(element) {
-  const folder = folderByCategory[element.category]
-  if (!folder) return null
-  return new URL(`images/${folder}/${slug(element.name)}.avif`, document.baseURI).href
-}
 
 function createSeat(element) {
   const item = document.createElement('li')
@@ -64,7 +31,7 @@ function createSeat(element) {
   label.textContent = '?'
   button.append(label)
 
-  const image = seatImage(element)
+  const image = elementImage(element)
   if (image) {
     const img = document.createElement('img')
     img.className = 'seat__photo'
@@ -153,17 +120,19 @@ function applyFilter() {
 export function initAuditorium() {
   if (!list) return
 
-  createLegend()
   buildGrid()
   render()
 
   store.on('change', render)
   store.on('discovered', (name) => seats.get(name)?.scrollIntoView({ block: 'nearest' }))
 
-  searchInput?.addEventListener('input', () => {
+  const syncSearch = () => {
     query = searchInput.value
     applyFilter()
-  })
+  }
+
+  searchInput?.addEventListener('input', syncSearch)
+  searchInput?.addEventListener('search', syncSearch)
 
   initSeatDrag({ list, board })
 }

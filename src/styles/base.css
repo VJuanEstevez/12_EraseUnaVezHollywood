@@ -1,14 +1,14 @@
 /* ── Tokens ─────────────────────────────────────────────── */
 :root {
-  --stage: #171412;
-  --stage-2: #201b17;
-  --strip: #0b0a09;
-  --panel: #221e19;
-  --panel-border: #4a4136;
+  --stage: #070d1a;
+  --stage-2: #0d1830;
+  --strip: #040814;
+  --panel: #122140;
+  --panel-border: #2a4066;
   --gold: #d9a441;
   --gold-strong: #f0be5b;
-  --ink: #f7efe2;
-  --ink-muted: #cbbca6;
+  --ink: #eef4ff;
+  --ink-muted: #a9bad6;
   --radius: 0.75rem;
   --space: 1rem;
   --font: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -35,9 +35,9 @@ body {
   line-height: 1.55;
   color: var(--ink);
   background:
-    radial-gradient(120% 60% at 50% -10%, #32281b 0%, transparent 62%),
-    var(--stage);
-  padding: clamp(1rem, 3vw, 2.5rem);
+    radial-gradient(120% 60% at 50% -10%, #1b3560 0%, transparent 62%),
+    radial-gradient(80% 50% at 50% 110%, #122a52 0%, transparent 60%),
+    linear-gradient(180deg, #0a1224 0%, var(--stage) 70%);
 }
 
 h1,
@@ -95,7 +95,7 @@ ol {
   z-index: 30;
   padding: 0.6rem 1rem;
   background: var(--gold);
-  color: #171412;
+  color: #0a1224;
   font-weight: 700;
   border-radius: 0 0 0.5rem 0.5rem;
 

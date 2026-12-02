@@ -12,7 +12,8 @@ export function boardClientRect() {
 
 /**
  * Coloca un elemento en la pantalla de cine.
- * Sin coordenadas se suelta en el centro (alternativa de clic y teclado).
+ * Sin coordenadas se suelta en una posición aleatoria despejada (alternativa de
+ * clic y teclado).
  * @returns {boolean} true si el elemento se ha colocado.
  */
 export function placeElement(name, clientX, clientY) {

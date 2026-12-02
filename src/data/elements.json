@@ -545,11 +545,6 @@
     "category": "film"
   },
   {
-    "name": "Buenos muchachos",
-    "description": "La vida de un gánster contada a toda prisa.",
-    "category": "film"
-  },
-  {
     "name": "Infiltrados",
     "description": "Dos caras de la misma ley en Boston.",
     "category": "film"
@@ -562,11 +557,6 @@
   {
     "name": "Michael Corleone",
     "description": "El heredero que no quería serlo.",
-    "category": "character"
-  },
-  {
-    "name": "Travis Bickle",
-    "description": "Un taxista solitario en la Nueva York de los 70.",
     "category": "character"
   },
   {
@@ -998,5 +988,105 @@
     "name": "Paul Newman",
     "description": "Paul Newman actor.",
     "category": "actor"
+  },
+  {
+    "name": "Palomitas",
+    "description": "El combustible oficial de cualquier maratón de cine.",
+    "category": "fun"
+  },
+  {
+    "name": "Entrada",
+    "description": "El papel que convierte a una persona en público.",
+    "category": "fun"
+  },
+  {
+    "name": "Gafas 3D",
+    "description": "Dos imágenes y un cerebro: la profundidad es una ilusión.",
+    "category": "fun"
+  },
+  {
+    "name": "Proyector",
+    "description": "La linterna mágica que llena la pantalla de historias.",
+    "category": "fun"
+  },
+  {
+    "name": "Aplauso",
+    "description": "El público devuelve la emoción en forma de ruido.",
+    "category": "fun"
+  },
+  {
+    "name": "Cine Inmersivo",
+    "description": "Cuando la pantalla deja de ser un marco.",
+    "category": "fun"
+  },
+  {
+    "name": "Visión Doble",
+    "description": "Dos gafas a la vez: el cine se vuelve caleidoscopio.",
+    "category": "fun"
+  },
+  {
+    "name": "Western",
+    "description": "Caballos, pistolas y horizonte: el mito de la frontera.",
+    "category": "genre"
+  },
+  {
+    "name": "Cine Clásico",
+    "description": "El blanco y negro que sigue enseñando a rodar.",
+    "category": "genre"
+  },
+  {
+    "name": "Ciencia Ficción",
+    "description": "El futuro como espejo del presente.",
+    "category": "genre"
+  },
+  {
+    "name": "Thriller",
+    "description": "La tensión que no deja parpadear.",
+    "category": "genre"
+  },
+  {
+    "name": "Comedia",
+    "description": "La risa como lenguaje universal.",
+    "category": "genre"
+  },
+  {
+    "name": "Terror",
+    "description": "El miedo que se queda contigo al salir de la sala.",
+    "category": "genre"
+  },
+  {
+    "name": "Drama",
+    "description": "Conflictos humanos que duelen y conmueven.",
+    "category": "genre"
+  },
+  {
+    "name": "Romance",
+    "description": "El amor en pantalla grande.",
+    "category": "genre"
+  },
+  {
+    "name": "Aventura",
+    "description": "Mapas, tesoros y peligros imposibles.",
+    "category": "genre"
+  },
+  {
+    "name": "Cine Negro",
+    "description": "Sombras, cinismo y calles mojadas.",
+    "category": "genre"
+  },
+  {
+    "name": "Musical",
+    "description": "Cuando la emoción se canta y se baila.",
+    "category": "genre"
+  },
+  {
+    "name": "Bélico",
+    "description": "El conflicto armado como escenario moral.",
+    "category": "genre"
+  },
+  {
+    "name": "Fantasía",
+    "description": "Mundos imposibles que se sienten reales.",
+    "category": "genre"
   }
 ]

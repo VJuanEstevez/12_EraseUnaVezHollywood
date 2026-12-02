@@ -1,13 +1,28 @@
 const drawer = document.querySelector('#nav-drawer')
 const openButton = document.querySelector('#open-menu')
 const closeButton = document.querySelector('#close-menu')
-const logo = document.querySelector('.top-brand__logo')
 
-function updateLogoVisibility() {
-  if (!logo) return
-  logo.classList.toggle('is-hidden', window.scrollY > 0)
+/* Controles fijos: se ocultan mientras hay scroll y vuelven al detenerse. */
+const floatingControls = [
+  document.querySelector('.top-brand'),
+  openButton,
+  document.querySelector('#clear-screen'),
+].filter(Boolean)
+
+const SHOW_AFTER_SCROLL_STOP = 200
+let scrollTimer = null
+
+function setFloatingHidden(hidden) {
+  for (const control of floatingControls) control.classList.toggle('is-hidden', hidden)
 }
-const clearButton = document.querySelector('#clear-board')
+
+/** Oculta durante el movimiento y las devuelve pasado un lapso sin scroll. */
+function hideWhileScrolling() {
+  setFloatingHidden(true)
+  clearTimeout(scrollTimer)
+  scrollTimer = setTimeout(() => setFloatingHidden(false), SHOW_AFTER_SCROLL_STOP)
+}
+
 const resetButton = document.querySelector('#reset-progress')
 
 /* Botones que abren otro diálogo: el cajón se cierra para no apilar modales. */
@@ -27,9 +42,9 @@ function closeFromBackdrop(event) {
 }
 
 /** Conecta el cajón lateral con las acciones disponibles. */
-export function initNavigation({ onClear, onReset }) {
-  updateLogoVisibility()
-  window.addEventListener('scroll', updateLogoVisibility, { passive: true })
+export function initNavigation({ onReset }) {
+  setFloatingHidden(false)
+  window.addEventListener('scroll', hideWhileScrolling, { passive: true })
 
   openButton?.addEventListener('click', () => {
     if (!drawer.open) drawer.showModal()
@@ -37,10 +52,6 @@ export function initNavigation({ onClear, onReset }) {
   closeButton?.addEventListener('click', () => drawer.close())
   drawer?.addEventListener('click', closeFromBackdrop)
 
-  clearButton?.addEventListener('click', () => {
-    drawer.close()
-    onClear?.()
-  })
   resetButton?.addEventListener('click', () => {
     drawer.close()
     onReset?.()

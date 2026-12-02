@@ -1,5 +1,8 @@
-const CACHE_NAME = 'ewh-v2'
+const CACHE_NAME = 'ewh-v4'
 const PRECACHE = ['./index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png']
+
+// Destinos cuyo contenido no cambia en caliente: se sirven desde la caché.
+const BINARY_DESTINATIONS = new Set(['image', 'font'])
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -21,6 +24,8 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url)
 
+  const isSameOrigin = url.origin === self.location.origin
+
   // Navegación: Network First con fallback a index.html
   if (request.mode === 'navigate') {
     event.respondWith(
@@ -33,8 +38,21 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Mismo origen: Cache First con guardado dinámico
-  if (url.origin === self.location.origin) {
+  // Mismo origen, mutable (CSS, JS, JSON, manifest): Network First para que
+  // una versión nueva nunca quede bloqueada por la caché.
+  if (isSameOrigin && !BINARY_DESTINATIONS.has(request.destination)) {
+    event.respondWith(
+      fetch(request).then((res) => {
+        const copy = res.clone()
+        caches.open(CACHE_NAME).then((cache) => cache.put(request, copy))
+        return res
+      }).catch(() => caches.match(request))
+    )
+    return
+  }
+
+  // Mismo origen, binario: Cache First con guardado dinámico
+  if (isSameOrigin) {
     event.respondWith(
       caches.match(request).then((cached) => {
         if (cached) return cached

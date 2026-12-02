@@ -1,4 +1,4 @@
-import { elementByName, totalElements, totalRecipes } from './game/recipes.js'
+import { elementByName } from './game/recipes.js'
 import { clearBoard } from './game/boardApi.js'
 import { initBoard } from './ui/board.js'
 import { initAuditorium } from './ui/auditorium.js'
@@ -11,7 +11,6 @@ import { on as busOn } from './ui/bus.js'
 
 const dom = {
   liveRegion: document.querySelector('#live-region'),
-  footerTotals: document.querySelector('#footer-totals'),
   clearButton: document.querySelector('#clear-screen'),
 }
 
@@ -58,18 +57,19 @@ busOn('element:placed', ({ name }) => {
   announce(`Elemento ${name} colocado en la pantalla de cine.`)
 })
 
+busOn('element:removed', ({ name }) => {
+  announce(`${name} eliminado de la pantalla de cine.`)
+})
+
 busOn('board:change', setClearEnabled)
 
 /* ── Arranque ───────────────────────────────────────────── */
 
 function boot() {
-  dom.footerTotals.textContent = `${totalElements} elementos · ${totalRecipes} combinaciones`
-
   store.load()
   initBoard()
   initAuditorium()
   initNavigation({
-    onClear: clearTheater,
     onReset: () => {
       const confirmed = window.confirm('¿Reiniciar todo el progreso? Se perderán los elementos descubiertos.')
       if (!confirmed) return
@@ -90,9 +90,18 @@ boot()
 
 /* ── Service Worker (PWA) ─────────────────────────────── */
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch((err) => console.warn('SW registration failed', err))
-  })
+  if (import.meta.env.PROD) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch((err) => console.warn('SW registration failed', err))
+    })
+  } else {
+    /* En desarrollo no se registra: se retira el SW y su caché para que los
+       cambios de CSS, JS y datos se vean siempre sin recargas forzadas. */
+    navigator.serviceWorker.getRegistrations().then((registrations) => {
+      registrations.forEach((registration) => registration.unregister())
+    })
+    caches.keys().then((keys) => Promise.all(keys.map((key) => caches.delete(key))))
+  }
 }
 
 /* ── Botón de instalación ─────────────────────────────── */

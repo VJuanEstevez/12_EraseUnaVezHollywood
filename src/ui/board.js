@@ -1,9 +1,10 @@
 import { categories, elementByName, findNextResult } from '../game/recipes.js'
 import { bindBoard } from '../game/boardApi.js'
-import { areStacked, clamp, findNeighbour, separateFrom } from './boardLayout.js'
+import { areStacked, clamp, findNeighbour, isFree, separateFrom } from './boardLayout.js'
 import { emit } from './bus.js'
 import * as store from './store.js'
 import { initTokenDrag } from './boardDrag.js'
+import { elementImage } from './imageAsset.js'
 import { burst, currentToast, hideHint, hideToast, prefersReduced, showHint, showToast } from './boardFx.js'
 
 const MAX_TOKENS = 14
@@ -44,46 +45,86 @@ function removeToken(token) {
   token.el.remove()
 }
 
+/**
+ * Punto aleatorio dentro del área de suelta para colocar una ficha llegada
+ * del patio: evita solapes y, si hay sitio, queda fuera del radio de combinación.
+ * @param {{ el: HTMLElement }} token ficha recién creada (para medirla)
+ * @returns {{ x: number, y: number }}
+ */
+function randomFreePoint(token) {
+  const areaW = drop.clientWidth
+  const areaH = drop.clientHeight
+  const halfW = token.el.offsetWidth / 2
+  const halfH = token.el.offsetHeight / 2
+  const minX = Math.min(halfW, areaW / 2)
+  const maxX = Math.max(minX, areaW - halfW)
+  const minY = Math.min(halfH, areaH / 2)
+  const maxY = Math.max(minY, areaH - halfH)
+
+  const randomPoint = () => ({
+    x: minX + Math.random() * (maxX - minX),
+    y: minY + Math.random() * (maxY - minY),
+  })
+
+  const isFarEnough = (point) =>
+    tokens.every((other) => other === token || Math.hypot(other.x - point.x, other.y - point.y) >= COMBINE_DISTANCE)
+
+  let fallback = null
+  for (let attempt = 0; attempt < 24; attempt += 1) {
+    const point = randomPoint()
+    if (!isFree(tokens, point.x, point.y, token)) continue
+    if (isFarEnough(point)) return point
+    fallback ??= point
+  }
+
+  return fallback ?? { x: areaW / 2, y: areaH / 2 }
+}
+
 function spawnToken(name, x, y) {
   const element = elementByName.get(name)
   if (!element) return null
 
   while (tokens.length >= MAX_TOKENS) removeToken(tokens[0])
 
-  const el = document.createElement('button')
-  el.type = 'button'
-  el.className = 'token is-spawning'
-  el.dataset.element = name
-  el.style.setProperty('--chip-color', categories[element.category].color)
-  el.title = `${name} — ${element.description}`
+  /* La ficha es el contenedor posicionado: dentro, la tarjeta (botón que
+     selecciona) y el botón de eliminar. No se anidan botones en HTML. */
+  const shell = document.createElement('div')
+  shell.className = 'token is-spawning'
+  shell.dataset.element = name
+  shell.style.setProperty('--chip-color', categories[element.category].color)
 
-  const folderByCategory = {
-    director: 'directors',
-    actor: 'actors',
-    actress: 'actresses',
-    film: 'films',
-  }
-  const folder = element ? folderByCategory[element.category] : null
-  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')
-  const image = folder ? new URL(`images/${folder}/${slug}.avif`, document.baseURI).href : null
+  const card = document.createElement('button')
+  card.type = 'button'
+  card.className = 'token__card'
+  card.title = `${name} — ${element.description}`
+
+  const image = elementImage(element)
   if (image) {
     const img = document.createElement('img')
     img.className = 'token__photo'
     img.alt = ''
     img.src = image
     img.addEventListener('error', () => img.remove())
-    el.append(img)
+    card.append(img)
   }
 
   const label = document.createElement('span')
   label.className = 'token__label'
   label.textContent = name
-  el.append(label)
+  card.append(label)
 
-  drop.append(el)
-  const token = { name, el, x: 0, y: 0 }
+  const removeButton = document.createElement('button')
+  removeButton.type = 'button'
+  removeButton.className = 'token__remove'
+  removeButton.dataset.tokenAction = 'remove'
+  removeButton.setAttribute('aria-label', `Eliminar ${name} de la pantalla`)
+  removeButton.textContent = '×'
+
+  shell.append(card, removeButton)
+  drop.append(shell)
+  const token = { name, el: shell, x: 0, y: 0 }
   tokens.push(token)
-  tokenByEl.set(el, token)
+  tokenByEl.set(shell, token)
   moveToken(token, x, y)
   emit('board:change', { count: tokens.length })
   updateHint()
@@ -94,6 +135,8 @@ function place(name, clientX, clientY) {
   if (typeof clientX !== 'number' || typeof clientY !== 'number') {
     const token = spawnToken(name, drop.clientWidth / 2, drop.clientHeight / 2)
     if (!token) return false
+    const point = randomFreePoint(token)
+    moveToken(token, point.x, point.y)
     tryCombineWithNeighbour(token)
     return true
   }
@@ -260,6 +303,17 @@ export function initBoard() {
   })
   initTokenDrag({ root, move: handleMove, drop: handleDrop, tap: handleTap })
   updateHint()
+
+  /* Quitar una ficha con su botón (hover) sin arrastrar ni seleccionar. */
+  drop.addEventListener('click', (event) => {
+    const control = event.target.closest?.('[data-token-action]')
+    if (!control) return
+    const token = tokenByEl.get(control.closest('.token'))
+    if (!token) return
+    emit('element:removed', { name: token.name })
+    removeToken(token)
+    updateHint()
+  })
 
   drop.addEventListener('animationend', (event) => {
     if (event.target instanceof Element) event.target.classList.remove('is-shaking', 'is-spawning')

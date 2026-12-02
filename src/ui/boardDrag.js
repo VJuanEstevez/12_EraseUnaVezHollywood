@@ -51,6 +51,8 @@ export function initTokenDrag({ root, move, drop, tap }) {
 
   function onPointerDown(event) {
     if (!event.isPrimary || event.button !== 0) return
+    /* Los controles de la ficha (p. ej. eliminar) no inician arrastre. */
+    if (event.target.closest?.('[data-token-action]')) return
     const el = event.target.closest?.('.token')
     if (!el || !root.contains(el)) return
 
@@ -70,6 +72,8 @@ export function initTokenDrag({ root, move, drop, tap }) {
 
   function onClick(event) {
     if (performance.now() - lastDragEnd < CLICK_SUPPRESS_MS) return
+    /* El clic en un control de la ficha no selecciona ni combina. */
+    if (event.target.closest?.('[data-token-action]')) return
     const el = event.target.closest?.('.token')
     if (el && root.contains(el)) tap(el)
   }

@@ -51,7 +51,7 @@
 }
 
 .seat:hover:not(:disabled) {
-  background: #322b23;
+  background: #16294a;
   transform: translateY(-2px);
 }
 
@@ -81,7 +81,7 @@
 
 .seat.is-locked {
   align-items: center;
-  background: #191613;
+  background: #0b1426;
   border-style: dashed;
   opacity: 0.5;
   cursor: not-allowed;
@@ -189,7 +189,7 @@
 }
 
 .cat-group__summary:hover {
-  background: rgb(247 239 226 / 5%);
+  background: rgb(214 232 255 / 6%);
 }
 
 /* Chevron propio: el marcador nativo desaparece al poner la suma en flex. */

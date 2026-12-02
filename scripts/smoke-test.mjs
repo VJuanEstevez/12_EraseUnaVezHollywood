@@ -2,11 +2,12 @@
  * Prueba de humo end-to-end.
  *
  * Arranca Chrome en modo headless con depuración remota, abre el juego y:
+ *   0. comprueba la pantalla inicial (logo, cómo jugar, «¡A rodar!») y la cierra
  *   1. comprueba que el panel HTML (fuera del canvas) carga los 3 elementos base
  *   2. arrastra "Persona" desde el panel hasta la pantalla de cine
  *   3. arrastra "Guion" sobre "Persona" → Actor (descubrimiento + toast)
  *   4. combina Cámara + Guion (sin receta) → toast de fallo
- *   5. pulsa una ficha del panel → el elemento se coloca en el centro
+ *   5. pulsa una ficha del panel → el elemento se coloca en una posición aleatoria
  *   6. recarga y comprueba la persistencia en localStorage
  *   7. guarda capturas
  *
@@ -230,7 +231,6 @@ async function main() {
       tokens: window.__ewhBoard.tokens.length,
       stats: document.querySelectorAll('#elements-list .seat:not([disabled])').length,
       live: document.querySelector('#live-region').textContent,
-      footer: document.querySelector('#footer-totals').textContent,
     }
   })()`)
   check('canvas de Phaser presente', boot.canvas === 1)
@@ -238,7 +238,23 @@ async function main() {
   check('panel con los 3 elementos base', boot.panel === 3, `fue ${boot.panel}`)
   check('pantalla vacía al inicio', boot.tokens === 0, `fue ${boot.tokens}`)
   check('progreso inicial: 3 butacas activas', boot.stats === 3, `fue ${boot.stats}`)
-  check('pie con totales del JSON', /131 elementos · 78 combinaciones/.test(boot.footer), boot.footer)
+
+  // 0) Pantalla inicial: aparece en cada carga y se cierra con «¡A rodar!».
+  const welcome = await client.evaluate(`(() => {
+    const dialog = document.querySelector('#welcome-dialog')
+    return {
+      open: Boolean(dialog?.open),
+      logo: Boolean(dialog?.querySelector('.nav-drawer__logo')),
+      steps: dialog?.querySelectorAll('.welcome-steps li').length ?? 0,
+      start: Boolean(document.querySelector('#welcome-start')),
+    }
+  })()`)
+  check('pantalla inicial abierta al cargar', welcome.open)
+  check('pantalla inicial con logo, cómo jugar y botón', welcome.logo && welcome.steps > 0 && welcome.start)
+  await client.evaluate(`document.querySelector('#welcome-start')?.click()`)
+  await sleep(200)
+  check('pantalla inicial cerrada al empezar',
+    await client.evaluate(`!document.querySelector('#welcome-dialog').open`))
 
   // Utilidad: coordenadas de escena → coordenadas de página.
   await client.evaluate(`document.querySelector('canvas').scrollIntoView({ block: 'center' })`)
@@ -270,7 +286,7 @@ async function main() {
     })
   }
 
-  /** Pulsación simple (sin mover): dispara el clic de colocación en el centro. */
+  /** Pulsación simple (sin mover): dispara el clic de colocación aleatoria. */
   const clickAt = async (point) => {
     await client.send('Input.dispatchMouseEvent', {
       type: 'mousePressed', x: point.x, y: point.y, button: 'left', buttons: 1, clickCount: 1,

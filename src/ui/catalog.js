@@ -4,7 +4,6 @@ import * as store from './store.js'
 
 const containers = [
   document.querySelector('#catalog-groups'),
-  document.querySelector('#nav-catalog-groups'),
 ]
 const progressText = document.querySelector('#catalog-progress')
 
@@ -31,7 +30,31 @@ function createChip({ name, found }) {
   return item
 }
 
-function createGroup(group) {
+function createGroup(group, accordion = true) {
+  if (!accordion) {
+    const section = document.createElement('section')
+    section.className = 'catalog-group'
+
+    const head = document.createElement('div')
+    head.className = 'catalog-group__head'
+
+    const title = document.createElement('h3')
+    title.className = 'catalog-group__title'
+    title.textContent = group.label
+
+    const count = document.createElement('p')
+    count.className = 'catalog-group__count'
+    count.textContent = `${group.found} de ${group.total}`
+
+    const list = document.createElement('ul')
+    list.className = 'catalog-grid'
+    list.append(...group.items.map(createChip))
+
+    head.append(title, count)
+    section.append(head, list)
+    return section
+  }
+
   const details = document.createElement('details')
   details.className = 'catalog-group cat-group'
   details.open = false
@@ -62,7 +85,8 @@ function render() {
 
   for (const container of containers) {
     if (!container) continue
-    container.replaceChildren(...groups.map(createGroup))
+    const accordion = container.id !== 'nav-catalog-groups'
+    container.replaceChildren(...groups.map((group) => createGroup(group, accordion)))
   }
 
   const pieced = groups.reduce((total, group) => total + group.found, 0)

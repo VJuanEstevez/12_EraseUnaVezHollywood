@@ -20,15 +20,24 @@
 
 .menu-toggle:hover {
   background: var(--gold);
-  color: #171412;
+  color: #0a1224;
 }
 
 .menu-toggle--floating {
+  position: fixed;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 30;
   background: var(--panel);
   box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 
-/* ── Marca junto al botón burger ────────────────────────── */
+/* ── Marca fija en la esquina superior izquierda ────────── */
 .top-brand {
   position: fixed;
   top: 0.75rem;
@@ -37,13 +46,10 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  transition: opacity 0.2s ease, transform 0.2s ease;
 
-  /* La marca flota sobre el contenido: solo el botón recibe los clics. */
+  /* La marca flota sobre el contenido sin capturar clics. */
   pointer-events: none;
-}
-
-.top-brand .menu-toggle {
-  pointer-events: auto;
 }
 
 .top-brand__logo {
@@ -55,7 +61,7 @@
   border-radius: 0.5rem;
   background:
     radial-gradient(circle at 0.55rem 0.3rem, var(--gold-strong) 0 0.1rem, transparent 0.13rem) 0 0 / 1.1rem 0.55rem repeat-x,
-    linear-gradient(180deg, #2a2118, #181411);
+    linear-gradient(180deg, #152b4d, #0b162b);
   box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
   text-shadow: 0 2px 12px rgb(217 164 65 / 25%);
 }
@@ -77,6 +83,14 @@
 }
 
 @media (max-width: 38rem) {
+  /* La marca pasa a la parte superior centrada. */
+  .top-brand {
+    left: 0;
+    right: 0;
+    top: 0.5rem;
+    justify-content: center;
+  }
+
   .top-brand__logo {
     padding: 0.6rem 0.55rem 0.3rem;
   }
@@ -132,7 +146,7 @@
 }
 
 .nav-drawer::backdrop {
-  background: rgb(8 6 5 / 72%);
+  background: rgb(3 7 16 / 74%);
   backdrop-filter: blur(2px);
 }
 
@@ -167,30 +181,40 @@
   text-align: left;
 }
 
-/* ── Logo oculto al hacer scroll ───────────────────────── */
-.top-brand__logo.is-hidden {
+/* ── Controles fijos ocultos al hacer scroll ────────────── */
+.top-brand.is-hidden {
   opacity: 0;
   transform: translateY(-0.6rem);
-  pointer-events: none;
-  transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-/* ── Buscador superior derecho ─────────────────────────── */
+.menu-toggle--floating.is-hidden,
+.clear-screen--floating.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(0.75rem);
+}
+
+/* Siguen en el orden de tabulación: al recibir el foco vuelven a mostrarse. */
+.menu-toggle--floating.is-hidden:focus,
+.clear-screen--floating.is-hidden:focus {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+/* ── Buscador centrado en la parte inferior ─────────────── */
 .top-search {
   position: fixed;
-  top: 0.75rem;
-  right: 0.75rem;
+  left: 50%;
+  bottom: 0.75rem;
   z-index: 30;
+  transform: translateX(-50%);
 }
 
 .top-search .seat-search__input {
-  width: 16rem;
-}
-
-@media (max-width: 38rem) {
-  .top-search .seat-search__input {
-    width: 10rem;
-  }
+  /* Ocupa el 40 % del viewport, sin bajar de 10rem en pantallas estrechas. */
+  width: 40vw;
+  min-width: 10rem;
 }
 
 /* ── Botón limpiar flotante inferior derecho ───────────── */
@@ -199,4 +223,10 @@
   right: 1rem;
   bottom: 1rem;
   z-index: 30;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease,
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }

@@ -12,7 +12,7 @@
 }
 
 .recipes-dialog::backdrop {
-  background: rgb(8 6 5 / 78%);
+  background: rgb(2 6 14 / 78%);
   backdrop-filter: blur(3px);
 }
 
