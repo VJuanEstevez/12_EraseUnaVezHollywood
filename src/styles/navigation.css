@@ -15,7 +15,9 @@
   border: 1px solid var(--gold);
   border-radius: 0.5rem;
   cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .menu-toggle:hover {
@@ -46,7 +48,9 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 
   /* La marca flota sobre el contenido sin capturar clics. */
   pointer-events: none;
@@ -60,7 +64,8 @@
   border: 1px solid var(--gold);
   border-radius: 0.5rem;
   background:
-    radial-gradient(circle at 0.55rem 0.3rem, var(--gold-strong) 0 0.1rem, transparent 0.13rem) 0 0 / 1.1rem 0.55rem repeat-x,
+    radial-gradient(circle at 0.55rem 0.3rem, var(--gold-strong) 0 0.1rem, transparent 0.13rem) 0
+      0 / 1.1rem 0.55rem repeat-x,
     linear-gradient(180deg, #152b4d, #0b162b);
   box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
   text-shadow: 0 2px 12px rgb(217 164 65 / 25%);

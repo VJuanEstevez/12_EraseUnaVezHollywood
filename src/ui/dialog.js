@@ -11,32 +11,40 @@
  *   onClose?: () => void,
  * }} options
  */
-export function bindDialog({ dialog, openButton = null, closeButton = null, beforeOpen = null, onClose = null }) {
+export function bindDialog({
+  dialog,
+  openButton = null,
+  closeButton = null,
+  beforeOpen = null,
+  onClose = null,
+}) {
   const api = {
     open() {
-      if (dialog && !dialog.open) dialog.showModal()
+      if (dialog && !dialog.open) dialog.showModal();
     },
     close() {
-      dialog?.close()
+      dialog?.close();
     },
-  }
+  };
 
-  if (!dialog) return api
+  if (!dialog) return api;
 
-  openButton?.addEventListener('click', () => {
-    beforeOpen?.()
-    api.open()
-  })
-  closeButton?.addEventListener('click', () => api.close())
-  if (onClose) dialog.addEventListener('close', onClose)
+  openButton?.addEventListener("click", () => {
+    beforeOpen?.();
+    api.open();
+  });
+  closeButton?.addEventListener("click", () => api.close());
+  if (onClose) dialog.addEventListener("close", onClose);
 
-  dialog.addEventListener('click', (event) => {
-    const rect = dialog.getBoundingClientRect()
+  dialog.addEventListener("click", (event) => {
+    const rect = dialog.getBoundingClientRect();
     const outside =
-      event.clientX < rect.left || event.clientX > rect.right ||
-      event.clientY < rect.top || event.clientY > rect.bottom
-    if (outside) api.close()
-  })
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom;
+    if (outside) api.close();
+  });
 
-  return api
+  return api;
 }

@@ -42,10 +42,22 @@
   right: 0.875rem;
   height: 1rem;
   background-image:
-    repeating-linear-gradient(90deg, rgb(217 164 65 / 22%) 0 0.5625rem, transparent 0.5625rem 1.625rem),
-    repeating-linear-gradient(90deg, rgb(217 164 65 / 22%) 0 0.5625rem, transparent 0.5625rem 1.625rem);
-  background-size: 100% 0.3125rem, 100% 0.3125rem;
-  background-position: 0 0, 0 0.6875rem;
+    repeating-linear-gradient(
+      90deg,
+      rgb(217 164 65 / 22%) 0 0.5625rem,
+      transparent 0.5625rem 1.625rem
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(217 164 65 / 22%) 0 0.5625rem,
+      transparent 0.5625rem 1.625rem
+    );
+  background-size:
+    100% 0.3125rem,
+    100% 0.3125rem;
+  background-position:
+    0 0,
+    0 0.6875rem;
   background-repeat: no-repeat;
 }
 
@@ -97,7 +109,8 @@
   left: 0;
   right: 0;
   height: 0.8125rem;
-  background: radial-gradient(circle at 0.875rem 0, #7f1d1d 0.8125rem, transparent 0.875rem) repeat-x;
+  background: radial-gradient(circle at 0.875rem 0, #7f1d1d 0.8125rem, transparent 0.875rem)
+    repeat-x;
   background-size: 1.75rem 0.8125rem;
 }
 
@@ -154,7 +167,9 @@
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.18s ease, visibility 0.18s;
+  transition:
+    opacity 0.18s ease,
+    visibility 0.18s;
 }
 
 .board__toast.is-visible {
@@ -210,4 +225,3 @@
     opacity: 0;
   }
 }
-

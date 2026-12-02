@@ -5,6 +5,7 @@
   flex-direction: column;
   align-items: center;
   gap: 1rem;
+
   /* Reserva el hueco de los controles fijos abajo (menú, buscador y limpiar). */
   padding-bottom: 3.5rem;
 }

@@ -1,13 +1,13 @@
-let board = null
+let board = null;
 
 /** Registra el módulo de la pantalla para que la interfaz le pida cosas. */
 export function bindBoard(instance) {
-  board = instance
+  board = instance;
 }
 
 /** Rectángulo del contenedor de la pantalla en coordenadas de cliente (viewport). */
 export function boardClientRect() {
-  return board ? board.rootRect() : null
+  return board ? board.rootRect() : null;
 }
 
 /**
@@ -17,11 +17,11 @@ export function boardClientRect() {
  * @returns {boolean} true si el elemento se ha colocado.
  */
 export function placeElement(name, clientX, clientY) {
-  if (!board) return false
-  return board.place(name, clientX, clientY)
+  if (!board) return false;
+  return board.place(name, clientX, clientY);
 }
 
 /** Limpia la pantalla de cine (las butacas no se tocan). */
 export function clearBoard() {
-  board?.clearScreen()
+  board?.clearScreen();
 }

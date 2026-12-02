@@ -2,2326 +2,1661 @@
   {
     "a": "Persona",
     "b": "Cámara",
-    "results": [
-      "Director"
-    ]
+    "results": ["Director"]
   },
   {
     "a": "Persona",
     "b": "Guion",
-    "results": [
-      "Actor",
-      "Actriz"
-    ]
+    "results": ["Actor", "Actriz"]
   },
   {
     "a": "Persona",
     "b": "Persona",
-    "results": [
-      "Público"
-    ]
+    "results": ["Público"]
   },
   {
     "a": "Director",
     "b": "Guion",
-    "results": [
-      "Película"
-    ]
+    "results": ["Película"]
   },
   {
     "a": "Película",
     "b": "Público",
-    "results": [
-      "Taquilla"
-    ]
+    "results": ["Taquilla"]
   },
   {
     "a": "Taquilla",
     "b": "Taquilla",
-    "results": [
-      "Blockbuster"
-    ]
+    "results": ["Blockbuster"]
   },
   {
     "a": "Actor",
     "b": "Público",
-    "results": [
-      "Fama"
-    ]
+    "results": ["Fama"]
   },
   {
     "a": "Actor",
     "b": "Fama",
-    "results": [
-      "Estrella de Cine"
-    ]
+    "results": ["Estrella de Cine"]
   },
   {
     "a": "Actriz",
     "b": "Fama",
-    "results": [
-      "Estrella de Cine"
-    ]
+    "results": ["Estrella de Cine"]
   },
   {
     "a": "Cámara",
     "b": "Actor",
-    "results": [
-      "Primer Plano"
-    ]
+    "results": ["Primer Plano"]
   },
   {
     "a": "Actor",
     "b": "Guion",
-    "results": [
-      "Personaje"
-    ]
+    "results": ["Personaje"]
   },
   {
     "a": "Estrella de Cine",
     "b": "Estrella de Cine",
-    "results": [
-      "Pareja de Hollywood"
-    ]
+    "results": ["Pareja de Hollywood"]
   },
   {
     "a": "Película",
     "b": "Película",
-    "results": [
-      "Festival de Cine"
-    ]
+    "results": ["Festival de Cine"]
   },
   {
     "a": "Estrella de Cine",
     "b": "Público",
-    "results": [
-      "Alfombra Roja"
-    ]
+    "results": ["Alfombra Roja"]
   },
   {
     "a": "Festival de Cine",
     "b": "Alfombra Roja",
-    "results": [
-      "Óscar"
-    ]
+    "results": ["Óscar"]
   },
   {
     "a": "Alfombra Roja",
     "b": "Cámara",
-    "results": [
-      "Paparazzi"
-    ]
+    "results": ["Paparazzi"]
   },
   {
     "a": "Óscar",
     "b": "Actor",
-    "results": [
-      "Daniel Day-Lewis"
-    ]
+    "results": ["Daniel Day-Lewis"]
   },
   {
     "a": "Óscar",
     "b": "Actriz",
-    "results": [
-      "Katherine Hepburn"
-    ]
+    "results": ["Katherine Hepburn"]
   },
   {
     "a": "Óscar",
     "b": "Director",
-    "results": [
-      "John Ford"
-    ]
+    "results": ["John Ford"]
   },
   {
     "a": "Katherine Hepburn",
     "b": "Película",
-    "results": [
-      "Historias de Filadelfia"
-    ]
+    "results": ["Historias de Filadelfia"]
   },
   {
     "a": "John Ford",
     "b": "Película",
-    "results": [
-      "Centauros del desierto"
-    ]
+    "results": ["Centauros del desierto"]
   },
   {
     "a": "John Ford",
     "b": "Blockbuster",
-    "results": [
-      "¡Qué verde era mi valle!"
-    ]
+    "results": ["¡Qué verde era mi valle!"]
   },
   {
     "a": "Historias de Filadelfia",
     "b": "Actor",
-    "results": [
-      "Cary Grant"
-    ]
+    "results": ["Cary Grant"]
   },
   {
     "a": "Centauros del desierto",
     "b": "Actor",
-    "results": [
-      "John Wayne"
-    ]
+    "results": ["John Wayne"]
   },
   {
     "a": "Cary Grant",
     "b": "Película",
-    "results": [
-      "Con faldas y a lo loco"
-    ]
+    "results": ["Con faldas y a lo loco"]
   },
   {
     "a": "John Wayne",
     "b": "Blockbuster",
-    "results": [
-      "El hombre que mató a Liberty Valance"
-    ]
+    "results": ["El hombre que mató a Liberty Valance"]
   },
   {
     "a": "Con faldas y a lo loco",
     "b": "Director",
-    "results": [
-      "Billy Wilder"
-    ]
+    "results": ["Billy Wilder"]
   },
   {
     "a": "Con faldas y a lo loco",
     "b": "Actriz",
-    "results": [
-      "Marilyn Monroe"
-    ]
+    "results": ["Marilyn Monroe"]
   },
   {
     "a": "Billy Wilder",
     "b": "Película",
-    "results": [
-      "El crepúsculo de los dioses"
-    ]
+    "results": ["El crepúsculo de los dioses"]
   },
   {
     "a": "Director",
     "b": "Fama",
-    "results": [
-      "Martin Scorsese"
-    ]
+    "results": ["Martin Scorsese"]
   },
   {
     "a": "Martin Scorsese",
     "b": "Película",
-    "results": [
-      "Taxi Driver"
-    ]
+    "results": ["Taxi Driver"]
   },
   {
     "a": "Martin Scorsese",
     "b": "Blockbuster",
-    "results": [
-      "Uno de los nuestros"
-    ]
+    "results": ["Uno de los nuestros"]
   },
   {
     "a": "Taxi Driver",
     "b": "Actor",
-    "results": [
-      "Robert De Niro"
-    ]
+    "results": ["Robert De Niro"]
   },
   {
     "a": "Director",
     "b": "Festival de Cine",
-    "results": [
-      "Francis Ford Coppola"
-    ]
+    "results": ["Francis Ford Coppola"]
   },
   {
     "a": "Francis Ford Coppola",
     "b": "Película",
-    "results": [
-      "El Padrino I"
-    ]
+    "results": ["El Padrino I"]
   },
   {
     "a": "Francis Ford Coppola",
     "b": "Blockbuster",
-    "results": [
-      "Apocalipsis ahora"
-    ]
+    "results": ["Apocalipsis ahora"]
   },
   {
     "a": "El Padrino I",
     "b": "Actor",
-    "results": [
-      "Marlon Brando"
-    ]
+    "results": ["Marlon Brando"]
   },
   {
     "a": "El Padrino I",
     "b": "Personaje",
-    "results": [
-      "Don Vito Corleone"
-    ]
+    "results": ["Don Vito Corleone"]
   },
   {
     "a": "Director",
     "b": "Alfombra Roja",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "Steven Spielberg",
     "b": "Película",
-    "results": [
-      "Tiburón"
-    ]
+    "results": ["Tiburón"]
   },
   {
     "a": "Steven Spielberg",
     "b": "Blockbuster",
-    "results": [
-      "Parque Jurásico"
-    ]
+    "results": ["Parque Jurásico"]
   },
   {
     "a": "Director",
     "b": "Taquilla",
-    "results": [
-      "Woody Allen"
-    ]
+    "results": ["Woody Allen"]
   },
   {
     "a": "Woody Allen",
     "b": "Película",
-    "results": [
-      "Annie Hall"
-    ]
+    "results": ["Annie Hall"]
   },
   {
     "a": "Woody Allen",
     "b": "Blockbuster",
-    "results": [
-      "Match Point"
-    ]
+    "results": ["Match Point"]
   },
   {
     "a": "Annie Hall",
     "b": "Actriz",
-    "results": [
-      "Diane Keaton"
-    ]
+    "results": ["Diane Keaton"]
   },
   {
     "a": "Match Point",
     "b": "Actriz",
-    "results": [
-      "Scarlett Johansson"
-    ]
+    "results": ["Scarlett Johansson"]
   },
   {
     "a": "Diane Keaton",
     "b": "Blockbuster",
-    "results": [
-      "Manhattan"
-    ]
+    "results": ["Manhattan"]
   },
   {
     "a": "Director",
     "b": "Blockbuster",
-    "results": [
-      "Stanley Kubrick"
-    ]
+    "results": ["Stanley Kubrick"]
   },
   {
     "a": "Stanley Kubrick",
     "b": "Película",
-    "results": [
-      "2001: Una odisea en el espacio"
-    ]
+    "results": ["2001: Una odisea en el espacio"]
   },
   {
     "a": "Stanley Kubrick",
     "b": "Blockbuster",
-    "results": [
-      "El resplandor"
-    ]
+    "results": ["El resplandor"]
   },
   {
     "a": "El resplandor",
     "b": "Actor",
-    "results": [
-      "Jack Nicholson"
-    ]
+    "results": ["Jack Nicholson"]
   },
   {
     "a": "Director",
     "b": "Público",
-    "results": [
-      "Alfred Hitchcock"
-    ]
+    "results": ["Alfred Hitchcock"]
   },
   {
     "a": "Alfred Hitchcock",
     "b": "Película",
-    "results": [
-      "Psicosis"
-    ]
+    "results": ["Psicosis"]
   },
   {
     "a": "Alfred Hitchcock",
     "b": "Blockbuster",
-    "results": [
-      "La ventana indiscreta"
-    ]
+    "results": ["La ventana indiscreta"]
   },
   {
     "a": "Psicosis",
     "b": "Personaje",
-    "results": [
-      "Norman Bates"
-    ]
+    "results": ["Norman Bates"]
   },
   {
     "a": "La ventana indiscreta",
     "b": "Actor",
-    "results": [
-      "James Stewart"
-    ]
+    "results": ["James Stewart"]
   },
   {
     "a": "James Stewart",
     "b": "Película",
-    "results": [
-      "Vértigo"
-    ]
+    "results": ["Vértigo"]
   },
   {
     "a": "Director",
     "b": "Estrella de Cine",
-    "results": [
-      "Orson Welles"
-    ]
+    "results": ["Orson Welles"]
   },
   {
     "a": "Orson Welles",
     "b": "Película",
-    "results": [
-      "Ciudadano Kane"
-    ]
+    "results": ["Ciudadano Kane"]
   },
   {
     "a": "Director",
     "b": "Pareja de Hollywood",
-    "results": [
-      "George Lucas"
-    ]
+    "results": ["George Lucas"]
   },
   {
     "a": "George Lucas",
     "b": "Película",
-    "results": [
-      "La guerra de las galaxias"
-    ]
+    "results": ["La guerra de las galaxias"]
   },
   {
     "a": "La guerra de las galaxias",
     "b": "Actor",
-    "results": [
-      "Harrison Ford"
-    ]
+    "results": ["Harrison Ford"]
   },
   {
     "a": "La guerra de las galaxias",
     "b": "Personaje",
-    "results": [
-      "Han Solo"
-    ]
+    "results": ["Han Solo"]
   },
   {
     "a": "Harrison Ford",
     "b": "Película",
-    "results": [
-      "Indiana Jones"
-    ]
+    "results": ["Indiana Jones"]
   },
   {
     "a": "Harrison Ford",
     "b": "Blockbuster",
-    "results": [
-      "El imperio contraataca"
-    ]
+    "results": ["El imperio contraataca"]
   },
   {
     "a": "Indiana Jones",
     "b": "Personaje",
-    "results": [
-      "Marion Ravenwood"
-    ]
+    "results": ["Marion Ravenwood"]
   },
   {
     "a": "Director",
     "b": "Paparazzi",
-    "results": [
-      "Christopher Nolan"
-    ]
+    "results": ["Christopher Nolan"]
   },
   {
     "a": "Christopher Nolan",
     "b": "Película",
-    "results": [
-      "El caballero oscuro"
-    ]
+    "results": ["El caballero oscuro"]
   },
   {
     "a": "El caballero oscuro",
     "b": "Actor",
-    "results": [
-      "Christian Bale"
-    ]
+    "results": ["Christian Bale"]
   },
   {
     "a": "Director",
     "b": "Primer Plano",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Quentin Tarantino",
     "b": "Película",
-    "results": [
-      "Pulp Fiction"
-    ]
+    "results": ["Pulp Fiction"]
   },
   {
     "a": "Quentin Tarantino",
     "b": "Blockbuster",
-    "results": [
-      "Django desencadenado"
-    ]
+    "results": ["Django desencadenado"]
   },
   {
     "a": "Pulp Fiction",
     "b": "Actor",
-    "results": [
-      "Samuel L. Jackson"
-    ]
+    "results": ["Samuel L. Jackson"]
   },
   {
     "a": "Director",
     "b": "Personaje",
-    "results": [
-      "Ridley Scott"
-    ]
+    "results": ["Ridley Scott"]
   },
   {
     "a": "Ridley Scott",
     "b": "Película",
-    "results": [
-      "Blade Runner"
-    ]
+    "results": ["Blade Runner"]
   },
   {
     "a": "Ridley Scott",
     "b": "Blockbuster",
-    "results": [
-      "Gladiator"
-    ]
+    "results": ["Gladiator"]
   },
   {
     "a": "Gladiator",
     "b": "Personaje",
-    "results": [
-      "Maximus"
-    ]
+    "results": ["Maximus"]
   },
   {
     "a": "Director",
     "b": "Película",
-    "results": [
-      "David Fincher"
-    ]
+    "results": ["David Fincher"]
   },
   {
     "a": "David Fincher",
     "b": "Película",
-    "results": [
-      "El club de la lucha"
-    ]
+    "results": ["El club de la lucha"]
   },
   {
     "a": "El club de la lucha",
     "b": "Actor",
-    "results": [
-      "Brad Pitt"
-    ]
+    "results": ["Brad Pitt"]
   },
   {
     "a": "El club de la lucha",
     "b": "Personaje",
-    "results": [
-      "Tyler Durden"
-    ]
+    "results": ["Tyler Durden"]
   },
   {
     "a": "Brad Pitt",
     "b": "Blockbuster",
-    "results": [
-      "Malditos bastardos"
-    ]
+    "results": ["Malditos bastardos"]
   },
   {
     "a": "Director",
     "b": "Cámara",
-    "results": [
-      "James Cameron"
-    ]
+    "results": ["James Cameron"]
   },
   {
     "a": "James Cameron",
     "b": "Película",
-    "results": [
-      "Titanic"
-    ]
+    "results": ["Titanic"]
   },
   {
     "a": "James Cameron",
     "b": "Blockbuster",
-    "results": [
-      "Avatar"
-    ]
+    "results": ["Avatar"]
   },
   {
     "a": "Titanic",
     "b": "Actor",
-    "results": [
-      "Leonardo Di Caprio"
-    ]
+    "results": ["Leonardo Di Caprio"]
   },
   {
     "a": "Titanic",
     "b": "Actriz",
-    "results": [
-      "Kate Winslet"
-    ]
+    "results": ["Kate Winslet"]
   },
   {
     "a": "Titanic",
     "b": "Personaje",
-    "results": [
-      "Rose DeWitt Bukater"
-    ]
+    "results": ["Rose DeWitt Bukater"]
   },
   {
     "a": "Leonardo Di Caprio",
     "b": "Personaje",
-    "results": [
-      "Jack Dawson"
-    ]
+    "results": ["Jack Dawson"]
   },
   {
     "a": "Director",
     "b": "Persona",
-    "results": [
-      "Peter Jackson"
-    ]
+    "results": ["Peter Jackson"]
   },
   {
     "a": "Peter Jackson",
     "b": "Película",
-    "results": [
-      "El Señor de los Anillos"
-    ]
+    "results": ["El Señor de los Anillos"]
   },
   {
     "a": "Peter Jackson",
     "b": "Blockbuster",
-    "results": [
-      "El señor de los anillos: la comunidad del anillo"
-    ]
+    "results": ["El señor de los anillos: la comunidad del anillo"]
   },
   {
     "a": "El Señor de los Anillos",
     "b": "Personaje",
-    "results": [
-      "Gollum"
-    ]
+    "results": ["Gollum"]
   },
   {
     "a": "Festival de Cine",
     "b": "Óscar",
-    "results": [
-      "Denis Villeneuve"
-    ]
+    "results": ["Denis Villeneuve"]
   },
   {
     "a": "Denis Villeneuve",
     "b": "Película",
-    "results": [
-      "Blade Runner 2049"
-    ]
+    "results": ["Blade Runner 2049"]
   },
   {
     "a": "Blade Runner 2049",
     "b": "Actor",
-    "results": [
-      "Ryan Gosling"
-    ]
+    "results": ["Ryan Gosling"]
   },
   {
     "a": "Ryan Gosling",
     "b": "Película",
-    "results": [
-      "La la land"
-    ]
+    "results": ["La la land"]
   },
   {
     "a": "La la land",
     "b": "Actriz",
-    "results": [
-      "Emma Stone"
-    ]
+    "results": ["Emma Stone"]
   },
   {
     "a": "Fama",
     "b": "Óscar",
-    "results": [
-      "Robert Zemeckis"
-    ]
+    "results": ["Robert Zemeckis"]
   },
   {
     "a": "Robert Zemeckis",
     "b": "Película",
-    "results": [
-      "Regreso al futuro"
-    ]
+    "results": ["Regreso al futuro"]
   },
   {
     "a": "Robert Zemeckis",
     "b": "Blockbuster",
-    "results": [
-      "Forrest Gump"
-    ]
+    "results": ["Forrest Gump"]
   },
   {
     "a": "Forrest Gump",
     "b": "Actor",
-    "results": [
-      "Tom Hanks"
-    ]
+    "results": ["Tom Hanks"]
   },
   {
     "a": "Tom Hanks",
     "b": "Blockbuster",
-    "results": [
-      "Salvar al soldado Ryan"
-    ]
+    "results": ["Salvar al soldado Ryan"]
   },
   {
     "a": "Salvar al soldado Ryan",
     "b": "Personaje",
-    "results": [
-      "Capitán Miller"
-    ]
+    "results": ["Capitán Miller"]
   },
   {
     "a": "Alfombra Roja",
     "b": "Óscar",
-    "results": [
-      "Clint Eastwood"
-    ]
+    "results": ["Clint Eastwood"]
   },
   {
     "a": "Clint Eastwood",
     "b": "Película",
-    "results": [
-      "Los puentes de Madison"
-    ]
+    "results": ["Los puentes de Madison"]
   },
   {
     "a": "Los puentes de Madison",
     "b": "Actriz",
-    "results": [
-      "Meryl Streep"
-    ]
+    "results": ["Meryl Streep"]
   },
   {
     "a": "Festival de Cine",
     "b": "Fama",
-    "results": [
-      "Sydney Lumet"
-    ]
+    "results": ["Sydney Lumet"]
   },
   {
     "a": "Sydney Lumet",
     "b": "Película",
-    "results": [
-      "Doce hombres sin piedad"
-    ]
+    "results": ["Doce hombres sin piedad"]
   },
   {
     "a": "Actor",
     "b": "Festival de Cine",
-    "results": [
-      "Al Pacino"
-    ]
+    "results": ["Al Pacino"]
   },
   {
     "a": "Al Pacino",
     "b": "Blockbuster",
-    "results": [
-      "El Padrino II"
-    ]
+    "results": ["El Padrino II"]
   },
   {
     "a": "El Padrino II",
     "b": "Personaje",
-    "results": [
-      "Michael Corleone"
-    ]
+    "results": ["Michael Corleone"]
   },
   {
     "a": "Al Pacino",
     "b": "Personaje",
-    "results": [
-      "Tony Montana"
-    ]
+    "results": ["Tony Montana"]
   },
   {
     "a": "Actor",
     "b": "Alfombra Roja",
-    "results": [
-      "Humphrey Bogart"
-    ]
+    "results": ["Humphrey Bogart"]
   },
   {
     "a": "Humphrey Bogart",
     "b": "Película",
-    "results": [
-      "Casablanca"
-    ]
+    "results": ["Casablanca"]
   },
   {
     "a": "Casablanca",
     "b": "Actriz",
-    "results": [
-      "Ingrid Bergman"
-    ]
+    "results": ["Ingrid Bergman"]
   },
   {
     "a": "Casablanca",
     "b": "Personaje",
-    "results": [
-      "Rick Blaine"
-    ]
+    "results": ["Rick Blaine"]
   },
   {
     "a": "Actor",
     "b": "Taquilla",
-    "results": [
-      "Matt Damon"
-    ]
+    "results": ["Matt Damon"]
   },
   {
     "a": "Matt Damon",
     "b": "Película",
-    "results": [
-      "Infiltrados"
-    ]
+    "results": ["Infiltrados"]
   },
   {
     "a": "Actor",
     "b": "Blockbuster",
-    "results": [
-      "Keanu Reeves"
-    ]
+    "results": ["Keanu Reeves"]
   },
   {
     "a": "Keanu Reeves",
     "b": "Película",
-    "results": [
-      "Matrix"
-    ]
+    "results": ["Matrix"]
   },
   {
     "a": "Matrix",
     "b": "Personaje",
-    "results": [
-      "Neo"
-    ]
+    "results": ["Neo"]
   },
   {
     "a": "Actor",
     "b": "Estrella de Cine",
-    "results": [
-      "Joaquin Phoenix"
-    ]
+    "results": ["Joaquin Phoenix"]
   },
   {
     "a": "Joaquin Phoenix",
     "b": "Película",
-    "results": [
-      "Joker"
-    ]
+    "results": ["Joker"]
   },
   {
     "a": "Actriz",
     "b": "Festival de Cine",
-    "results": [
-      "Anne Hathaway"
-    ]
+    "results": ["Anne Hathaway"]
   },
   {
     "a": "Anne Hathaway",
     "b": "Película",
-    "results": [
-      "Interstellar"
-    ]
+    "results": ["Interstellar"]
   },
   {
     "a": "Actor",
     "b": "Pareja de Hollywood",
-    "results": [
-      "Tom Cruise"
-    ]
+    "results": ["Tom Cruise"]
   },
   {
     "a": "Actor",
     "b": "Paparazzi",
-    "results": [
-      "Will Smith"
-    ]
+    "results": ["Will Smith"]
   },
   {
     "a": "Actor",
     "b": "Primer Plano",
-    "results": [
-      "Anthony Hopkins"
-    ]
+    "results": ["Anthony Hopkins"]
   },
   {
     "a": "Anthony Hopkins",
     "b": "Personaje",
-    "results": [
-      "Hannibal Lecter"
-    ]
+    "results": ["Hannibal Lecter"]
   },
   {
     "a": "Actor",
     "b": "Personaje",
-    "results": [
-      "Sylvester Stallone"
-    ]
+    "results": ["Sylvester Stallone"]
   },
   {
     "a": "Actor",
     "b": "Película",
-    "results": [
-      "Arnold Schwarzenegger"
-    ]
+    "results": ["Arnold Schwarzenegger"]
   },
   {
     "a": "Actriz",
     "b": "Alfombra Roja",
-    "results": [
-      "Mia Farrow"
-    ]
+    "results": ["Mia Farrow"]
   },
   {
     "a": "Actriz",
     "b": "Taquilla",
-    "results": [
-      "Bette Davis"
-    ]
+    "results": ["Bette Davis"]
   },
   {
     "a": "Actriz",
     "b": "Blockbuster",
-    "results": [
-      "Julia Roberts"
-    ]
+    "results": ["Julia Roberts"]
   },
   {
     "a": "Actriz",
     "b": "Público",
-    "results": [
-      "Audrey Hepburn"
-    ]
+    "results": ["Audrey Hepburn"]
   },
   {
     "a": "Actriz",
     "b": "Estrella de Cine",
-    "results": [
-      "Frances McDormand"
-    ]
+    "results": ["Frances McDormand"]
   },
   {
     "a": "Actriz",
     "b": "Pareja de Hollywood",
-    "results": [
-      "Charlize Theron"
-    ]
+    "results": ["Charlize Theron"]
   },
   {
     "a": "Actriz",
     "b": "Paparazzi",
-    "results": [
-      "Barbie"
-    ]
+    "results": ["Barbie"]
   },
   {
     "a": "Estrella de Cine",
     "b": "Óscar",
-    "results": [
-      "Tim Burton"
-    ]
+    "results": ["Tim Burton"]
   },
   {
     "a": "Festival de Cine",
     "b": "Estrella de Cine",
-    "results": [
-      "Joel Coen"
-    ]
+    "results": ["Joel Coen"]
   },
   {
     "a": "Taquilla",
     "b": "Óscar",
-    "results": [
-      "Guillermo del Toro"
-    ]
+    "results": ["Guillermo del Toro"]
   },
   {
     "a": "Blockbuster",
     "b": "Óscar",
-    "results": [
-      "Alfonso Cuarón"
-    ]
+    "results": ["Alfonso Cuarón"]
   },
   {
     "a": "Público",
     "b": "Fama",
-    "results": [
-      "Alejandro G. Iñárritu"
-    ]
+    "results": ["Alejandro G. Iñárritu"]
   },
   {
     "a": "Primer Plano",
     "b": "Fama",
-    "results": [
-      "Greta Gerwig"
-    ]
+    "results": ["Greta Gerwig"]
   },
   {
     "a": "Público",
     "b": "Taquilla",
-    "results": [
-      "Sofia Coppola"
-    ]
+    "results": ["Sofia Coppola"]
   },
   {
     "a": "Público",
     "b": "Blockbuster",
-    "results": [
-      "Kathryn Bigelow"
-    ]
+    "results": ["Kathryn Bigelow"]
   },
   {
     "a": "Público",
     "b": "Primer Plano",
-    "results": [
-      "Ron Howard"
-    ]
+    "results": ["Ron Howard"]
   },
   {
     "a": "Público",
     "b": "Personaje",
-    "results": [
-      "Mel Brooks"
-    ]
+    "results": ["Mel Brooks"]
   },
   {
     "a": "Público",
     "b": "Pareja de Hollywood",
-    "results": [
-      "Blake Edwards"
-    ]
+    "results": ["Blake Edwards"]
   },
   {
     "a": "Público",
     "b": "Festival de Cine",
-    "results": [
-      "Norman Jewison"
-    ]
+    "results": ["Norman Jewison"]
   },
   {
     "a": "Actor",
     "b": "Persona",
-    "results": [
-      "Denzel Washington"
-    ]
+    "results": ["Denzel Washington"]
   },
   {
     "a": "Actor",
     "b": "Director",
-    "results": [
-      "Morgan Freeman"
-    ]
+    "results": ["Morgan Freeman"]
   },
   {
     "a": "Público",
     "b": "Alfombra Roja",
-    "results": [
-      "Johnny Depp"
-    ]
+    "results": ["Johnny Depp"]
   },
   {
     "a": "Johnny Depp",
     "b": "Personaje",
-    "results": [
-      "Jack Sparrow"
-    ]
+    "results": ["Jack Sparrow"]
   },
   {
     "a": "Público",
     "b": "Óscar",
-    "results": [
-      "Edward Norton"
-    ]
+    "results": ["Edward Norton"]
   },
   {
     "a": "Público",
     "b": "Paparazzi",
-    "results": [
-      "Jake Gyllenhaal"
-    ]
+    "results": ["Jake Gyllenhaal"]
   },
   {
     "a": "Taquilla",
     "b": "Fama",
-    "results": [
-      "Adam Driver"
-    ]
+    "results": ["Adam Driver"]
   },
   {
     "a": "Actriz",
     "b": "Primer Plano",
-    "results": [
-      "Natalie Portman"
-    ]
+    "results": ["Natalie Portman"]
   },
   {
     "a": "Actriz",
     "b": "Personaje",
-    "results": [
-      "Cate Blanchett"
-    ]
+    "results": ["Cate Blanchett"]
   },
   {
     "a": "Actriz",
     "b": "Película",
-    "results": [
-      "Nicole Kidman"
-    ]
+    "results": ["Nicole Kidman"]
   },
   {
     "a": "Actriz",
     "b": "Cámara",
-    "results": [
-      "Jennifer Lawrence"
-    ]
+    "results": ["Jennifer Lawrence"]
   },
   {
     "a": "Actriz",
     "b": "Persona",
-    "results": [
-      "Margot Robbie"
-    ]
+    "results": ["Margot Robbie"]
   },
   {
     "a": "Actriz",
     "b": "Guion",
-    "results": [
-      "Amy Adams"
-    ]
+    "results": ["Amy Adams"]
   },
   {
     "a": "Actriz",
     "b": "Director",
-    "results": [
-      "Jessica Chastain"
-    ]
+    "results": ["Jessica Chastain"]
   },
   {
     "a": "Taquilla",
     "b": "Estrella de Cine",
-    "results": [
-      "Saoirse Ronan"
-    ]
+    "results": ["Saoirse Ronan"]
   },
   {
     "a": "Taquilla",
     "b": "Primer Plano",
-    "results": [
-      "Florence Pugh"
-    ]
+    "results": ["Florence Pugh"]
   },
   {
     "a": "Taquilla",
     "b": "Personaje",
-    "results": [
-      "Zendaya"
-    ]
+    "results": ["Zendaya"]
   },
   {
     "a": "Taquilla",
     "b": "Pareja de Hollywood",
-    "results": [
-      "Viola Davis"
-    ]
+    "results": ["Viola Davis"]
   },
   {
     "a": "Taquilla",
     "b": "Festival de Cine",
-    "results": [
-      "Lupita Nyong'o"
-    ]
+    "results": ["Lupita Nyong'o"]
   },
   {
     "a": "Taquilla",
     "b": "Alfombra Roja",
-    "results": [
-      "Robert Redford"
-    ]
+    "results": ["Robert Redford"]
   },
   {
     "a": "Taquilla",
     "b": "Paparazzi",
-    "results": [
-      "Paul Newman"
-    ]
+    "results": ["Paul Newman"]
   },
   {
     "a": "Taquilla",
     "b": "Película",
-    "results": [
-      "Ben Hur"
-    ]
+    "results": ["Ben Hur"]
   },
   {
     "a": "Guion",
     "b": "Película",
-    "results": [
-      "Origen"
-    ]
+    "results": ["Origen"]
   },
   {
     "a": "Guion",
     "b": "Festival de Cine",
-    "results": [
-      "Perros de la calle"
-    ]
+    "results": ["Perros de la calle"]
   },
   {
     "a": "Cámara",
     "b": "Estrella de Cine",
-    "results": [
-      "Kill Bill"
-    ]
+    "results": ["Kill Bill"]
   },
   {
     "a": "Festival de Cine",
     "b": "Película",
-    "results": [
-      "Lawrence de Arabia"
-    ]
+    "results": ["Lawrence de Arabia"]
   },
   {
     "a": "Estrella de Cine",
     "b": "Película",
-    "results": [
-      "Lo que el viento se llevó"
-    ]
+    "results": ["Lo que el viento se llevó"]
   },
   {
     "a": "Primer Plano",
     "b": "Película",
-    "results": [
-      "Cantando bajo la lluvia"
-    ]
+    "results": ["Cantando bajo la lluvia"]
   },
   {
     "a": "Personaje",
     "b": "Película",
-    "results": [
-      "El mago de Oz"
-    ]
+    "results": ["El mago de Oz"]
   },
   {
     "a": "El mago de Oz",
     "b": "Personaje",
-    "results": [
-      "Dorothy Gale"
-    ]
+    "results": ["Dorothy Gale"]
   },
   {
     "a": "Cámara",
     "b": "Personaje",
-    "results": [
-      "El octavo pasajero"
-    ]
+    "results": ["El octavo pasajero"]
   },
   {
     "a": "El octavo pasajero",
     "b": "Personaje",
-    "results": [
-      "Ellen Ripley"
-    ]
+    "results": ["Ellen Ripley"]
   },
   {
     "a": "Película",
     "b": "Fama",
-    "results": [
-      "Toro salvaje"
-    ]
+    "results": ["Toro salvaje"]
   },
   {
     "a": "Toro salvaje",
     "b": "Personaje",
-    "results": [
-      "Jake LaMotta"
-    ]
+    "results": ["Jake LaMotta"]
   },
   {
     "a": "Blockbuster",
     "b": "Película",
-    "results": [
-      "Interestelar"
-    ]
+    "results": ["Interestelar"]
   },
   {
     "a": "Óscar",
     "b": "Película",
-    "results": [
-      "Parásitos"
-    ]
+    "results": ["Parásitos"]
   },
   {
     "a": "Blockbuster",
     "b": "Taquilla",
-    "results": [
-      "Jurassic Park"
-    ]
+    "results": ["Jurassic Park"]
   },
   {
     "a": "Cámara",
     "b": "Guion",
-    "results": [
-      "El padrino"
-    ]
+    "results": ["El padrino"]
   },
   {
     "a": "Personaje",
     "b": "Fama",
-    "results": [
-      "Darth Vader"
-    ]
+    "results": ["Darth Vader"]
   },
   {
     "a": "Personaje",
     "b": "Festival de Cine",
-    "results": [
-      "James Bond"
-    ]
+    "results": ["James Bond"]
   },
   {
     "a": "Personaje",
     "b": "Alfombra Roja",
-    "results": [
-      "El vagabundo"
-    ]
+    "results": ["El vagabundo"]
   },
   {
     "a": "Personaje",
     "b": "Óscar",
-    "results": [
-      "Gandalf"
-    ]
+    "results": ["Gandalf"]
   },
   {
     "a": "Personaje",
     "b": "Blockbuster",
-    "results": [
-      "Tony Stark"
-    ]
+    "results": ["Tony Stark"]
   },
   {
     "a": "Personaje",
     "b": "Estrella de Cine",
-    "results": [
-      "Walter White"
-    ]
+    "results": ["Walter White"]
   },
   {
     "a": "John Wayne",
     "b": "Película",
-    "results": [
-      "Centauros del desierto"
-    ]
+    "results": ["Centauros del desierto"]
   },
   {
     "a": "Leonardo Di Caprio",
     "b": "Película",
-    "results": [
-      "Titanic"
-    ]
+    "results": ["Titanic"]
   },
   {
     "a": "Robert De Niro",
     "b": "Película",
-    "results": [
-      "Taxi Driver"
-    ]
+    "results": ["Taxi Driver"]
   },
   {
     "a": "Al Pacino",
     "b": "Película",
-    "results": [
-      "El Padrino I"
-    ]
+    "results": ["El Padrino I"]
   },
   {
     "a": "Tom Hanks",
     "b": "Película",
-    "results": [
-      "Forrest Gump"
-    ]
+    "results": ["Forrest Gump"]
   },
   {
     "a": "Marlon Brando",
     "b": "Película",
-    "results": [
-      "El Padrino I"
-    ]
+    "results": ["El Padrino I"]
   },
   {
     "a": "Jack Nicholson",
     "b": "Película",
-    "results": [
-      "El resplandor"
-    ]
+    "results": ["El resplandor"]
   },
   {
     "a": "Christian Bale",
     "b": "Película",
-    "results": [
-      "El caballero oscuro"
-    ]
+    "results": ["El caballero oscuro"]
   },
   {
     "a": "Brad Pitt",
     "b": "Película",
-    "results": [
-      "El club de la lucha"
-    ]
+    "results": ["El club de la lucha"]
   },
   {
     "a": "Samuel L. Jackson",
     "b": "Película",
-    "results": [
-      "Pulp Fiction"
-    ]
+    "results": ["Pulp Fiction"]
   },
   {
     "a": "Kate Winslet",
     "b": "Película",
-    "results": [
-      "Titanic"
-    ]
+    "results": ["Titanic"]
   },
   {
     "a": "Meryl Streep",
     "b": "Película",
-    "results": [
-      "Los puentes de Madison"
-    ]
+    "results": ["Los puentes de Madison"]
   },
   {
     "a": "Diane Keaton",
     "b": "Película",
-    "results": [
-      "Annie Hall"
-    ]
+    "results": ["Annie Hall"]
   },
   {
     "a": "Ingrid Bergman",
     "b": "Película",
-    "results": [
-      "Casablanca"
-    ]
+    "results": ["Casablanca"]
   },
   {
     "a": "Marilyn Monroe",
     "b": "Película",
-    "results": [
-      "Con faldas y a lo loco"
-    ]
+    "results": ["Con faldas y a lo loco"]
   },
   {
     "a": "Scarlett Johansson",
     "b": "Película",
-    "results": [
-      "Match Point"
-    ]
+    "results": ["Match Point"]
   },
   {
     "a": "Emma Stone",
     "b": "Película",
-    "results": [
-      "La la land"
-    ]
+    "results": ["La la land"]
   },
   {
     "a": "Billy Wilder",
     "b": "Blockbuster",
-    "results": [
-      "Con faldas y a lo loco"
-    ]
+    "results": ["Con faldas y a lo loco"]
   },
   {
     "a": "Marlon Brando",
     "b": "Blockbuster",
-    "results": [
-      "Apocalipsis ahora"
-    ]
+    "results": ["Apocalipsis ahora"]
   },
   {
     "a": "James Stewart",
     "b": "Blockbuster",
-    "results": [
-      "La ventana indiscreta"
-    ]
+    "results": ["La ventana indiscreta"]
   },
   {
     "a": "Cary Grant",
     "b": "Blockbuster",
-    "results": [
-      "Historias de Filadelfia"
-    ]
+    "results": ["Historias de Filadelfia"]
   },
   {
     "a": "Ryan Gosling",
     "b": "Blockbuster",
-    "results": [
-      "La la land"
-    ]
+    "results": ["La la land"]
   },
   {
     "a": "George Lucas",
     "b": "Blockbuster",
-    "results": [
-      "La guerra de las galaxias"
-    ]
+    "results": ["La guerra de las galaxias"]
   },
   {
     "a": "Christopher Nolan",
     "b": "Blockbuster",
-    "results": [
-      "El caballero oscuro"
-    ]
+    "results": ["El caballero oscuro"]
   },
   {
     "a": "Orson Welles",
     "b": "Blockbuster",
-    "results": [
-      "Ciudadano Kane"
-    ]
+    "results": ["Ciudadano Kane"]
   },
   {
     "a": "David Fincher",
     "b": "Blockbuster",
-    "results": [
-      "El club de la lucha"
-    ]
+    "results": ["El club de la lucha"]
   },
   {
     "a": "Denis Villeneuve",
     "b": "Blockbuster",
-    "results": [
-      "Blade Runner 2049"
-    ]
+    "results": ["Blade Runner 2049"]
   },
   {
     "a": "Sydney Lumet",
     "b": "Blockbuster",
-    "results": [
-      "Doce hombres sin piedad"
-    ]
+    "results": ["Doce hombres sin piedad"]
   },
   {
     "a": "Clint Eastwood",
     "b": "Blockbuster",
-    "results": [
-      "Los puentes de Madison"
-    ]
+    "results": ["Los puentes de Madison"]
   },
   {
     "a": "Leonardo Di Caprio",
     "b": "Blockbuster",
-    "results": [
-      "Titanic"
-    ]
+    "results": ["Titanic"]
   },
   {
     "a": "Jack Nicholson",
     "b": "Blockbuster",
-    "results": [
-      "El resplandor"
-    ]
+    "results": ["El resplandor"]
   },
   {
     "a": "Christian Bale",
     "b": "Blockbuster",
-    "results": [
-      "El caballero oscuro"
-    ]
+    "results": ["El caballero oscuro"]
   },
   {
     "a": "Matt Damon",
     "b": "Blockbuster",
-    "results": [
-      "Infiltrados"
-    ]
+    "results": ["Infiltrados"]
   },
   {
     "a": "Samuel L. Jackson",
     "b": "Blockbuster",
-    "results": [
-      "Pulp Fiction"
-    ]
+    "results": ["Pulp Fiction"]
   },
   {
     "a": "Keanu Reeves",
     "b": "Blockbuster",
-    "results": [
-      "Matrix"
-    ]
+    "results": ["Matrix"]
   },
   {
     "a": "Joaquin Phoenix",
     "b": "Blockbuster",
-    "results": [
-      "Joker"
-    ]
+    "results": ["Joker"]
   },
   {
     "a": "Humphrey Bogart",
     "b": "Blockbuster",
-    "results": [
-      "Casablanca"
-    ]
+    "results": ["Casablanca"]
   },
   {
     "a": "Katherine Hepburn",
     "b": "Blockbuster",
-    "results": [
-      "Historias de Filadelfia"
-    ]
+    "results": ["Historias de Filadelfia"]
   },
   {
     "a": "Kate Winslet",
     "b": "Blockbuster",
-    "results": [
-      "Titanic"
-    ]
+    "results": ["Titanic"]
   },
   {
     "a": "Meryl Streep",
     "b": "Blockbuster",
-    "results": [
-      "Los puentes de Madison"
-    ]
+    "results": ["Los puentes de Madison"]
   },
   {
     "a": "Ingrid Bergman",
     "b": "Blockbuster",
-    "results": [
-      "Casablanca"
-    ]
+    "results": ["Casablanca"]
   },
   {
     "a": "Marilyn Monroe",
     "b": "Blockbuster",
-    "results": [
-      "Con faldas y a lo loco"
-    ]
+    "results": ["Con faldas y a lo loco"]
   },
   {
     "a": "Scarlett Johansson",
     "b": "Blockbuster",
-    "results": [
-      "Match Point"
-    ]
+    "results": ["Match Point"]
   },
   {
     "a": "Anne Hathaway",
     "b": "Blockbuster",
-    "results": [
-      "Interstellar"
-    ]
+    "results": ["Interstellar"]
   },
   {
     "a": "Emma Stone",
     "b": "Blockbuster",
-    "results": [
-      "La la land"
-    ]
+    "results": ["La la land"]
   },
   {
     "a": "Titanic",
     "b": "Director",
-    "results": [
-      "James Cameron"
-    ]
+    "results": ["James Cameron"]
   },
   {
     "a": "El Señor de los Anillos",
     "b": "Director",
-    "results": [
-      "Peter Jackson"
-    ]
+    "results": ["Peter Jackson"]
   },
   {
     "a": "Uno de los nuestros",
     "b": "Director",
-    "results": [
-      "Martin Scorsese"
-    ]
+    "results": ["Martin Scorsese"]
   },
   {
     "a": "Uno de los nuestros",
     "b": "Actor",
-    "results": [
-      "Robert De Niro"
-    ]
+    "results": ["Robert De Niro"]
   },
   {
     "a": "Taxi Driver",
     "b": "Director",
-    "results": [
-      "Martin Scorsese"
-    ]
+    "results": ["Martin Scorsese"]
   },
   {
     "a": "Centauros del desierto",
     "b": "Director",
-    "results": [
-      "John Ford"
-    ]
+    "results": ["John Ford"]
   },
   {
     "a": "¡Qué verde era mi valle!",
     "b": "Director",
-    "results": [
-      "John Ford"
-    ]
+    "results": ["John Ford"]
   },
   {
     "a": "El hombre que mató a Liberty Valance",
     "b": "Director",
-    "results": [
-      "John Ford"
-    ]
+    "results": ["John Ford"]
   },
   {
     "a": "El hombre que mató a Liberty Valance",
     "b": "Actor",
-    "results": [
-      "John Wayne"
-    ]
+    "results": ["John Wayne"]
   },
   {
     "a": "Historias de Filadelfia",
     "b": "Actriz",
-    "results": [
-      "Katherine Hepburn"
-    ]
+    "results": ["Katherine Hepburn"]
   },
   {
     "a": "El Padrino II",
     "b": "Director",
-    "results": [
-      "Francis Ford Coppola"
-    ]
+    "results": ["Francis Ford Coppola"]
   },
   {
     "a": "El Padrino II",
     "b": "Actor",
-    "results": [
-      "Al Pacino"
-    ]
+    "results": ["Al Pacino"]
   },
   {
     "a": "Los puentes de Madison",
     "b": "Director",
-    "results": [
-      "Clint Eastwood"
-    ]
+    "results": ["Clint Eastwood"]
   },
   {
     "a": "El Padrino I",
     "b": "Director",
-    "results": [
-      "Francis Ford Coppola"
-    ]
+    "results": ["Francis Ford Coppola"]
   },
   {
     "a": "Parque Jurásico",
     "b": "Director",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "Tiburón",
     "b": "Director",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "Indiana Jones",
     "b": "Director",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "Indiana Jones",
     "b": "Actor",
-    "results": [
-      "Harrison Ford"
-    ]
+    "results": ["Harrison Ford"]
   },
   {
     "a": "Forrest Gump",
     "b": "Director",
-    "results": [
-      "Robert Zemeckis"
-    ]
+    "results": ["Robert Zemeckis"]
   },
   {
     "a": "Salvar al soldado Ryan",
     "b": "Director",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "Salvar al soldado Ryan",
     "b": "Actor",
-    "results": [
-      "Tom Hanks"
-    ]
+    "results": ["Tom Hanks"]
   },
   {
     "a": "Annie Hall",
     "b": "Director",
-    "results": [
-      "Woody Allen"
-    ]
+    "results": ["Woody Allen"]
   },
   {
     "a": "Manhattan",
     "b": "Director",
-    "results": [
-      "Woody Allen"
-    ]
+    "results": ["Woody Allen"]
   },
   {
     "a": "Manhattan",
     "b": "Actriz",
-    "results": [
-      "Diane Keaton"
-    ]
+    "results": ["Diane Keaton"]
   },
   {
     "a": "Match Point",
     "b": "Director",
-    "results": [
-      "Woody Allen"
-    ]
+    "results": ["Woody Allen"]
   },
   {
     "a": "2001: Una odisea en el espacio",
     "b": "Director",
-    "results": [
-      "Stanley Kubrick"
-    ]
+    "results": ["Stanley Kubrick"]
   },
   {
     "a": "El resplandor",
     "b": "Director",
-    "results": [
-      "Stanley Kubrick"
-    ]
+    "results": ["Stanley Kubrick"]
   },
   {
     "a": "Psicosis",
     "b": "Director",
-    "results": [
-      "Alfred Hitchcock"
-    ]
+    "results": ["Alfred Hitchcock"]
   },
   {
     "a": "Vértigo",
     "b": "Director",
-    "results": [
-      "Alfred Hitchcock"
-    ]
+    "results": ["Alfred Hitchcock"]
   },
   {
     "a": "Vértigo",
     "b": "Actor",
-    "results": [
-      "James Stewart"
-    ]
+    "results": ["James Stewart"]
   },
   {
     "a": "La ventana indiscreta",
     "b": "Director",
-    "results": [
-      "Alfred Hitchcock"
-    ]
+    "results": ["Alfred Hitchcock"]
   },
   {
     "a": "Ciudadano Kane",
     "b": "Director",
-    "results": [
-      "Orson Welles"
-    ]
+    "results": ["Orson Welles"]
   },
   {
     "a": "El crepúsculo de los dioses",
     "b": "Director",
-    "results": [
-      "Billy Wilder"
-    ]
+    "results": ["Billy Wilder"]
   },
   {
     "a": "Con faldas y a lo loco",
     "b": "Actor",
-    "results": [
-      "Cary Grant"
-    ]
+    "results": ["Cary Grant"]
   },
   {
     "a": "La guerra de las galaxias",
     "b": "Director",
-    "results": [
-      "George Lucas"
-    ]
+    "results": ["George Lucas"]
   },
   {
     "a": "El imperio contraataca",
     "b": "Actor",
-    "results": [
-      "Harrison Ford"
-    ]
+    "results": ["Harrison Ford"]
   },
   {
     "a": "El caballero oscuro",
     "b": "Director",
-    "results": [
-      "Christopher Nolan"
-    ]
+    "results": ["Christopher Nolan"]
   },
   {
     "a": "Origen",
     "b": "Director",
-    "results": [
-      "Christopher Nolan"
-    ]
+    "results": ["Christopher Nolan"]
   },
   {
     "a": "Origen",
     "b": "Actor",
-    "results": [
-      "Leonardo Di Caprio"
-    ]
+    "results": ["Leonardo Di Caprio"]
   },
   {
     "a": "Interstellar",
     "b": "Director",
-    "results": [
-      "Christopher Nolan"
-    ]
+    "results": ["Christopher Nolan"]
   },
   {
     "a": "Interstellar",
     "b": "Actriz",
-    "results": [
-      "Anne Hathaway"
-    ]
+    "results": ["Anne Hathaway"]
   },
   {
     "a": "Pulp Fiction",
     "b": "Director",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Perros de la calle",
     "b": "Director",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Kill Bill",
     "b": "Director",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Malditos bastardos",
     "b": "Director",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Malditos bastardos",
     "b": "Actor",
-    "results": [
-      "Brad Pitt"
-    ]
+    "results": ["Brad Pitt"]
   },
   {
     "a": "Django desencadenado",
     "b": "Director",
-    "results": [
-      "Quentin Tarantino"
-    ]
+    "results": ["Quentin Tarantino"]
   },
   {
     "a": "Casablanca",
     "b": "Actor",
-    "results": [
-      "Humphrey Bogart"
-    ]
+    "results": ["Humphrey Bogart"]
   },
   {
     "a": "Doce hombres sin piedad",
     "b": "Director",
-    "results": [
-      "Sydney Lumet"
-    ]
+    "results": ["Sydney Lumet"]
   },
   {
     "a": "El octavo pasajero",
     "b": "Director",
-    "results": [
-      "Ridley Scott"
-    ]
+    "results": ["Ridley Scott"]
   },
   {
     "a": "Blade Runner",
     "b": "Director",
-    "results": [
-      "Ridley Scott"
-    ]
+    "results": ["Ridley Scott"]
   },
   {
     "a": "Blade Runner",
     "b": "Actor",
-    "results": [
-      "Harrison Ford"
-    ]
+    "results": ["Harrison Ford"]
   },
   {
     "a": "Apocalipsis ahora",
     "b": "Director",
-    "results": [
-      "Francis Ford Coppola"
-    ]
+    "results": ["Francis Ford Coppola"]
   },
   {
     "a": "Apocalipsis ahora",
     "b": "Actor",
-    "results": [
-      "Marlon Brando"
-    ]
+    "results": ["Marlon Brando"]
   },
   {
     "a": "Toro salvaje",
     "b": "Director",
-    "results": [
-      "Martin Scorsese"
-    ]
+    "results": ["Martin Scorsese"]
   },
   {
     "a": "Toro salvaje",
     "b": "Actor",
-    "results": [
-      "Robert De Niro"
-    ]
+    "results": ["Robert De Niro"]
   },
   {
     "a": "Infiltrados",
     "b": "Director",
-    "results": [
-      "Martin Scorsese"
-    ]
+    "results": ["Martin Scorsese"]
   },
   {
     "a": "Infiltrados",
     "b": "Actor",
-    "results": [
-      "Matt Damon"
-    ]
+    "results": ["Matt Damon"]
   },
   {
     "a": "Gladiator",
     "b": "Director",
-    "results": [
-      "Ridley Scott"
-    ]
+    "results": ["Ridley Scott"]
   },
   {
     "a": "El club de la lucha",
     "b": "Director",
-    "results": [
-      "David Fincher"
-    ]
+    "results": ["David Fincher"]
   },
   {
     "a": "El señor de los anillos: la comunidad del anillo",
     "b": "Director",
-    "results": [
-      "Peter Jackson"
-    ]
+    "results": ["Peter Jackson"]
   },
   {
     "a": "Avatar",
     "b": "Director",
-    "results": [
-      "James Cameron"
-    ]
+    "results": ["James Cameron"]
   },
   {
     "a": "Matrix",
     "b": "Actor",
-    "results": [
-      "Keanu Reeves"
-    ]
+    "results": ["Keanu Reeves"]
   },
   {
     "a": "Interestelar",
     "b": "Director",
-    "results": [
-      "Christopher Nolan"
-    ]
+    "results": ["Christopher Nolan"]
   },
   {
     "a": "Interestelar",
     "b": "Actriz",
-    "results": [
-      "Anne Hathaway"
-    ]
+    "results": ["Anne Hathaway"]
   },
   {
     "a": "La la land",
     "b": "Actor",
-    "results": [
-      "Ryan Gosling"
-    ]
+    "results": ["Ryan Gosling"]
   },
   {
     "a": "Joker",
     "b": "Actor",
-    "results": [
-      "Joaquin Phoenix"
-    ]
+    "results": ["Joaquin Phoenix"]
   },
   {
     "a": "Blade Runner 2049",
     "b": "Director",
-    "results": [
-      "Denis Villeneuve"
-    ]
+    "results": ["Denis Villeneuve"]
   },
   {
     "a": "Jurassic Park",
     "b": "Director",
-    "results": [
-      "Steven Spielberg"
-    ]
+    "results": ["Steven Spielberg"]
   },
   {
     "a": "El padrino",
     "b": "Director",
-    "results": [
-      "Francis Ford Coppola"
-    ]
+    "results": ["Francis Ford Coppola"]
   },
   {
     "a": "El padrino",
     "b": "Actor",
-    "results": [
-      "Marlon Brando"
-    ]
+    "results": ["Marlon Brando"]
   },
   {
     "a": "Regreso al futuro",
     "b": "Director",
-    "results": [
-      "Robert Zemeckis"
-    ]
+    "results": ["Robert Zemeckis"]
   },
   {
     "a": "Público",
     "b": "Público",
-    "results": [
-      "Palomitas"
-    ]
+    "results": ["Palomitas"]
   },
   {
     "a": "Taquilla",
     "b": "Persona",
-    "results": [
-      "Entrada"
-    ]
+    "results": ["Entrada"]
   },
   {
     "a": "Cámara",
     "b": "Blockbuster",
-    "results": [
-      "Gafas 3D"
-    ]
+    "results": ["Gafas 3D"]
   },
   {
     "a": "Cámara",
     "b": "Festival de Cine",
-    "results": [
-      "Proyector"
-    ]
+    "results": ["Proyector"]
   },
   {
     "a": "Palomitas",
     "b": "Público",
-    "results": [
-      "Aplauso"
-    ]
+    "results": ["Aplauso"]
   },
   {
     "a": "Gafas 3D",
     "b": "Cámara",
-    "results": [
-      "Cine Inmersivo"
-    ]
+    "results": ["Cine Inmersivo"]
   },
   {
     "a": "Gafas 3D",
     "b": "Gafas 3D",
-    "results": [
-      "Visión Doble"
-    ]
+    "results": ["Visión Doble"]
   },
   {
     "a": "John Wayne",
     "b": "Centauros del desierto",
-    "results": [
-      "Western"
-    ]
+    "results": ["Western"]
   },
   {
     "a": "Casablanca",
     "b": "Ciudadano Kane",
-    "results": [
-      "Cine Clásico"
-    ]
+    "results": ["Cine Clásico"]
   },
   {
     "a": "2001: Una odisea en el espacio",
     "b": "La guerra de las galaxias",
-    "results": [
-      "Ciencia Ficción"
-    ]
+    "results": ["Ciencia Ficción"]
   },
   {
     "a": "Alfred Hitchcock",
     "b": "Psicosis",
-    "results": [
-      "Thriller"
-    ]
+    "results": ["Thriller"]
   },
   {
     "a": "Woody Allen",
     "b": "Annie Hall",
-    "results": [
-      "Comedia"
-    ]
+    "results": ["Comedia"]
   },
   {
     "a": "El resplandor",
     "b": "Psicosis",
-    "results": [
-      "Terror"
-    ]
+    "results": ["Terror"]
   },
   {
     "a": "El Padrino I",
     "b": "Lo que el viento se llevó",
-    "results": [
-      "Drama"
-    ]
+    "results": ["Drama"]
   },
   {
     "a": "Titanic",
     "b": "Casablanca",
-    "results": [
-      "Romance"
-    ]
+    "results": ["Romance"]
   },
   {
     "a": "Indiana Jones",
     "b": "Parque Jurásico",
-    "results": [
-      "Aventura"
-    ]
+    "results": ["Aventura"]
   },
   {
     "a": "El crepúsculo de los dioses",
     "b": "Humphrey Bogart",
-    "results": [
-      "Cine Negro"
-    ]
+    "results": ["Cine Negro"]
   },
   {
     "a": "Cantando bajo la lluvia",
     "b": "El mago de Oz",
-    "results": [
-      "Musical"
-    ]
+    "results": ["Musical"]
   },
   {
     "a": "Salvar al soldado Ryan",
     "b": "Apocalipsis ahora",
-    "results": [
-      "Bélico"
-    ]
+    "results": ["Bélico"]
   },
   {
     "a": "El Señor de los Anillos",
     "b": "El mago de Oz",
-    "results": [
-      "Fantasía"
-    ]
+    "results": ["Fantasía"]
   }
 ]
