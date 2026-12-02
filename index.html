@@ -8,21 +8,22 @@
   <meta name="description"
     content="Juego de combinación al estilo alchemy: mezcla Persona, Cámara y Guion y descubre las recetas del cine." />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <meta name="theme-color" content="#d9a441" />
+  <meta name="theme-color" content="#0a1224" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Hollywood" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <script type="module" crossorigin src="./assets/index-Bury7Tk9.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dx4oRP9Q.css">
+  <script type="module" crossorigin src="./assets/index-BRi_vHey.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CjPAoR93.css">
 </head>
 
 <body>
   <a class="skip-link" href="#board">Saltar al tablero</a>
 
+  <button type="button" class="menu-toggle menu-toggle--floating" id="open-menu" aria-label="Abrir menú">☰</button>
+
   <div class="top-brand">
-    <button type="button" class="menu-toggle menu-toggle--floating" id="open-menu" aria-label="Abrir menú">☰</button>
     <h1 class="top-brand__logo">
       <small>Erase una vez</small>
       <strong>Hollywood</strong>
@@ -30,8 +31,15 @@
   </div>
 
   <search class="top-search">
-    <input class="seat-search__input" id="seat-search" type="search" placeholder="Buscar elemento descubierto"
-      autocomplete="off" spellcheck="false" aria-label="Buscar elemento descubierto" />
+    <span class="top-search__marquee" aria-hidden="true">
+      <span class="top-search__marquee-track">
+        <span>Busca en el archivo: directores, películas, personajes, oficios…</span>
+        <span>Busca en el archivo: directores, películas, personajes, oficios…</span>
+      </span>
+    </span>
+    <input class="seat-search__input" id="seat-search" type="search"
+      placeholder="Buscar elemento…" autocomplete="off" spellcheck="false"
+      aria-label="Buscar elemento en el patio de butacas" />
   </search>
 
   <main class="game">
@@ -51,7 +59,8 @@
           <div class="board__valance"></div>
         </div>
         <div class="board__drop" id="board-drop">
-          <p class="board__hint" id="board-hint">Arrastra una butaca del patio y suéltala sobre otra para combinarlas</p>
+          <p class="board__hint" id="board-hint">Arrastra una butaca del patio y suéltala sobre otra para combinarlas
+          </p>
           <div class="board__toast" id="board-toast" aria-hidden="true">
             <p class="board__toast-title"></p>
             <p class="board__toast-text"></p>
@@ -92,17 +101,28 @@
     </div>
     <nav class="nav-drawer__actions" aria-label="Acciones del juego">
       <button type="button" class="button button--ghost" id="install-app" hidden>Instalar app</button>
-      <button type="button" class="button button--ghost" id="clear-board">Limpiar la pantalla</button>
-      <button type="button" class="button button--ghost" id="open-recipes">Ver combinaciones</button>
-      <button type="button" class="button button--ghost" id="open-catalog">Ver el archivo</button>
-      <button type="button" class="button button--ghost" id="welcome-open">Cómo jugar</button>
-      <button type="button" class="button button--ghost" id="reset-progress">Reiniciar progreso</button>
+      <button type="button" class="button button--ghost" id="clear-board">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="12" rx="1.5" /><path d="M8 20.5h8M7.5 8.5l5 5m0-5l-5 5" /></svg>
+        Limpiar la pantalla
+      </button>
+      <button type="button" class="button button--ghost" id="open-recipes">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h13v16H6a1.5 1.5 0 0 0-1.5 1.5z" /><path d="M4.5 5.5v16M8.5 8.5h7M8.5 12h7M8.5 15.5h4" /></svg>
+        Ver combinaciones
+      </button>
+      <button type="button" class="button button--ghost" id="open-catalog">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 7.5h17v12h-17z" /><path d="M3.5 7.5V5h17v2.5" /><path d="M9.5 12h5" /></svg>
+        Ver el archivo
+      </button>
+      <button type="button" class="button button--ghost" id="welcome-open">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" /><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .9-1 1.7M12 16.8h.01" /></svg>
+        Cómo jugar
+      </button>
+      <button type="button" class="button button--ghost" id="reset-progress">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 12a8.5 8.5 0 1 0 8.5-8.5 9.2 9.2 0 0 0-6.36 2.59L3.5 8.2" /><path d="M3.5 3.5v4.7h4.7" /></svg>
+        Reiniciar progreso
+      </button>
     </nav>
 
-    <section class="nav-catalog" aria-labelledby="nav-catalog-title">
-      <h3 id="nav-catalog-title" class="nav-catalog__title">Archivo de Hollywood</h3>
-      <div id="nav-catalog-groups" class="catalog-groups"></div>
-    </section>
   </dialog>
 
   <dialog id="recipes-dialog" class="recipes-dialog" aria-labelledby="recipes-dialog-title">
@@ -129,6 +149,10 @@
   </dialog>
 
   <dialog id="welcome-dialog" class="recipes-dialog welcome-dialog" aria-labelledby="welcome-title">
+    <div class="nav-drawer__logo" aria-hidden="true">
+      <small>Erase una vez</small>
+      <strong>Hollywood</strong>
+    </div>
     <div class="recipes-dialog__head">
       <h2 id="welcome-title">¿Cómo se juega?</h2>
     </div>
@@ -145,7 +169,10 @@
     </div>
   </dialog>
 
-  <button type="button" class="button button--gold clear-screen--floating" id="clear-screen" aria-label="Limpiar la pantalla">🧹</button>
+  <button type="button" class="button button--gold clear-screen--floating" id="clear-screen"
+    aria-label="Limpiar la pantalla">
+    <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15" /><path d="M9.5 7V4.5h5V7" /><path d="M6.5 7l1 13h9l1-13" /><path d="M10 11v5M14 11v5" /></svg>
+  </button>
 
 </body>
 

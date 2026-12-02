@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ewh-v2'
+const CACHE_NAME = 'ewh-v3'
 const PRECACHE = ['./index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png']
 
 self.addEventListener('install', (event) => {
