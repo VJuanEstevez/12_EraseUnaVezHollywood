@@ -14,14 +14,15 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Hollywood" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <script type="module" crossorigin src="./assets/index-BRi_vHey.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CjPAoR93.css">
+  <script type="module" crossorigin src="./assets/index-T1FPRH79.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DsiDZkHY.css">
 </head>
 
 <body>
   <a class="skip-link" href="#board">Saltar al tablero</a>
 
-  <button type="button" class="menu-toggle menu-toggle--floating" id="open-menu" aria-label="Abrir menú">☰</button>
+  <button type="button" class="menu-toggle menu-toggle--floating" id="open-menu"
+    aria-label="Abrir menú" title="Abrir menú">☰</button>
 
   <div class="top-brand">
     <h1 class="top-brand__logo">
@@ -31,15 +32,8 @@
   </div>
 
   <search class="top-search">
-    <span class="top-search__marquee" aria-hidden="true">
-      <span class="top-search__marquee-track">
-        <span>Busca en el archivo: directores, películas, personajes, oficios…</span>
-        <span>Busca en el archivo: directores, películas, personajes, oficios…</span>
-      </span>
-    </span>
-    <input class="seat-search__input" id="seat-search" type="search"
-      placeholder="Buscar elemento…" autocomplete="off" spellcheck="false"
-      aria-label="Buscar elemento en el patio de butacas" />
+    <input class="seat-search__input" id="seat-search" type="search" placeholder="Busca elemento…" autocomplete="off"
+      spellcheck="false" aria-label="Buscar elemento en el patio de butacas" />
   </search>
 
   <main class="game">
@@ -83,13 +77,6 @@
 
   <p id="live-region" class="visually-hidden" role="status" aria-live="polite"></p>
 
-  <footer class="site-footer">
-    <div class="site-footer__row">
-      <p id="footer-totals"></p>
-      <ul id="category-legend" class="category-legend"></ul>
-    </div>
-  </footer>
-
   <dialog id="nav-drawer" class="nav-drawer" aria-labelledby="nav-title">
     <div class="nav-drawer__logo" aria-hidden="true">
       <small>Erase una vez</small>
@@ -101,24 +88,33 @@
     </div>
     <nav class="nav-drawer__actions" aria-label="Acciones del juego">
       <button type="button" class="button button--ghost" id="install-app" hidden>Instalar app</button>
-      <button type="button" class="button button--ghost" id="clear-board">
-        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="12" rx="1.5" /><path d="M8 20.5h8M7.5 8.5l5 5m0-5l-5 5" /></svg>
-        Limpiar la pantalla
-      </button>
       <button type="button" class="button button--ghost" id="open-recipes">
-        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h13v16H6a1.5 1.5 0 0 0-1.5 1.5z" /><path d="M4.5 5.5v16M8.5 8.5h7M8.5 12h7M8.5 15.5h4" /></svg>
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h13v16H6a1.5 1.5 0 0 0-1.5 1.5z" />
+          <path d="M4.5 5.5v16M8.5 8.5h7M8.5 12h7M8.5 15.5h4" />
+        </svg>
         Ver combinaciones
       </button>
       <button type="button" class="button button--ghost" id="open-catalog">
-        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 7.5h17v12h-17z" /><path d="M3.5 7.5V5h17v2.5" /><path d="M9.5 12h5" /></svg>
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M3.5 7.5h17v12h-17z" />
+          <path d="M3.5 7.5V5h17v2.5" />
+          <path d="M9.5 12h5" />
+        </svg>
         Ver el archivo
       </button>
       <button type="button" class="button button--ghost" id="welcome-open">
-        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" /><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .9-1 1.7M12 16.8h.01" /></svg>
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .9-1 1.7M12 16.8h.01" />
+        </svg>
         Cómo jugar
       </button>
       <button type="button" class="button button--ghost" id="reset-progress">
-        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 12a8.5 8.5 0 1 0 8.5-8.5 9.2 9.2 0 0 0-6.36 2.59L3.5 8.2" /><path d="M3.5 3.5v4.7h4.7" /></svg>
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M3.5 12a8.5 8.5 0 1 0 8.5-8.5 9.2 9.2 0 0 0-6.36 2.59L3.5 8.2" />
+          <path d="M3.5 3.5v4.7h4.7" />
+        </svg>
         Reiniciar progreso
       </button>
     </nav>
@@ -170,8 +166,13 @@
   </dialog>
 
   <button type="button" class="button button--gold clear-screen--floating" id="clear-screen"
-    aria-label="Limpiar la pantalla">
-    <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15" /><path d="M9.5 7V4.5h5V7" /><path d="M6.5 7l1 13h9l1-13" /><path d="M10 11v5M14 11v5" /></svg>
+    aria-label="Limpiar la pantalla" title="Limpiar la pantalla">
+    <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4.5 7h15" />
+      <path d="M9.5 7V4.5h5V7" />
+      <path d="M6.5 7l1 13h9l1-13" />
+      <path d="M10 11v5M14 11v5" />
+    </svg>
   </button>
 
 </body>
